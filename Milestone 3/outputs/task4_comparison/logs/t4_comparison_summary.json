@@ -1,0 +1,262 @@
+{
+  "variants": {
+    "base": {
+      "weights": "pretrained",
+      "sampler": "ddim",
+      "steps": 50,
+      "guidance_scale": 7.5,
+      "label": "base: pretrained, DDIM 50"
+    },
+    "fast": {
+      "weights": "pretrained",
+      "sampler": "dpmpp_2m_karras",
+      "steps": 20,
+      "guidance_scale": 7.5,
+      "label": "fast: pretrained, DPM++ 2M Karras 20"
+    },
+    "lora": {
+      "weights": "lora",
+      "sampler": "ddim",
+      "steps": 50,
+      "guidance_scale": 7.5,
+      "label": "lora: cross-attention LoRA, DDIM 50"
+    }
+  },
+  "comparisons": [
+    "fast vs base",
+    "lora vs base"
+  ],
+  "n_prompt_images": 200,
+  "n_reference_images": 400,
+  "fid_noise_floor": 143.1629499436338,
+  "summary_table": [
+    {
+      "variant": "base",
+      "n_images": 200,
+      "FID": 147.39253131070336,
+      "FID_above_floor": 4.229581367069557,
+      "KID_x1000": 6.363097897743009,
+      "KID_x1000_std": 2.37728046620181,
+      "IS": 10.899413108825684,
+      "IS_std": 1.1418417692184448,
+      "CLIP_B32": 31.37304361909628,
+      "CLIP_L14": 26.55783115575711,
+      "top1_B32": 0.875,
+      "top5_B32": 0.9916666666666667,
+      "top1_L14": 0.8791666666666667,
+      "seed_diversity": 0.17262569088488816,
+      "sec_per_image": 6.763833333333334,
+      "peak_memory_mb": 4511.3
+    },
+    {
+      "variant": "fast",
+      "n_images": 200,
+      "FID": 145.7691130899321,
+      "FID_above_floor": 2.606163146298286,
+      "KID_x1000": 7.869573733229641,
+      "KID_x1000_std": 2.949180612935588,
+      "IS": 11.243216514587402,
+      "IS_std": 1.2767733335494995,
+      "CLIP_B32": 31.498280099282663,
+      "CLIP_L14": 26.694887386014063,
+      "top1_B32": 0.8958333333333334,
+      "top5_B32": 1.0,
+      "top1_L14": 0.9,
+      "seed_diversity": 0.16762352734804153,
+      "sec_per_image": 2.847533333333333,
+      "peak_memory_mb": 4511.4
+    },
+    {
+      "variant": "lora",
+      "n_images": 200,
+      "FID": 149.03369236382053,
+      "FID_above_floor": 5.87074242018673,
+      "KID_x1000": 7.8270997661600425,
+      "KID_x1000_std": 3.0762709006668896,
+      "IS": 11.15666675567627,
+      "IS_std": 1.3270512819290161,
+      "CLIP_B32": 31.58368355905016,
+      "CLIP_L14": 26.833729706704617,
+      "top1_B32": 0.8541666666666666,
+      "top5_B32": 0.9916666666666667,
+      "top1_L14": 0.8791666666666667,
+      "seed_diversity": 0.16923021133989097,
+      "sec_per_image": 6.867483333333333,
+      "peak_memory_mb": 4511.3
+    },
+    {
+      "variant": "real",
+      "n_images": 200,
+      "FID": 143.1629499436338,
+      "FID_above_floor": 0.0,
+      "KID_x1000": 0.919526011550098,
+      "KID_x1000_std": 1.8637123234464963,
+      "IS": 10.239840507507324,
+      "IS_std": 1.029050350189209,
+      "CLIP_B32": 30.367074318230152,
+      "CLIP_L14": 26.016325809061527,
+      "top1_B32": 0.725,
+      "top5_B32": 0.975,
+      "top1_L14": 0.81,
+      "seed_diversity": NaN,
+      "sec_per_image": NaN,
+      "peak_memory_mb": NaN
+    }
+  ],
+  "paired": [
+    {
+      "comparison": "fast \u2212 base",
+      "judge": "CLIP B32",
+      "mean_delta": 0.13768741488456726,
+      "ci_low": -0.049399387091398225,
+      "ci_high": 0.33005185201764087,
+      "wilcoxon_p": 0.23131159811016822,
+      "win_rate": 0.55,
+      "n_pairs": 200
+    },
+    {
+      "comparison": "fast \u2212 base",
+      "judge": "CLIP L14",
+      "mean_delta": 0.08277951925992966,
+      "ci_low": -0.133310485817492,
+      "ci_high": 0.30148285161703825,
+      "wilcoxon_p": 0.6385225508851615,
+      "win_rate": 0.5,
+      "n_pairs": 200
+    },
+    {
+      "comparison": "lora \u2212 base",
+      "judge": "CLIP B32",
+      "mean_delta": 0.09892810881137848,
+      "ci_low": -0.16626299768686295,
+      "ci_high": 0.3570155899971721,
+      "wilcoxon_p": 0.0715153035665675,
+      "win_rate": 0.57,
+      "n_pairs": 200
+    },
+    {
+      "comparison": "lora \u2212 base",
+      "judge": "CLIP L14",
+      "mean_delta": 0.15238212049007416,
+      "ci_low": -0.12846503499895334,
+      "ci_high": 0.44154861606657503,
+      "wilcoxon_p": 0.5888278608903452,
+      "win_rate": 0.525,
+      "n_pairs": 200
+    }
+  ],
+  "findings": {
+    "fast vs base": [
+      "Distribution: FID 147.4 -> 145.8 (floor 143.2); KID x1000 6.36 -> 7.87 (smaller than 2 subset sd = 5.90); IS 10.90 -> 11.24.",
+      "Alignment, CLIP B32: mean \u0394 +0.14 [-0.05, +0.33], Wilcoxon p = 0.231 (not significant), fast higher on 55% of captions.",
+      "Alignment, CLIP L14: mean \u0394 +0.08 [-0.13, +0.30], Wilcoxon p = 0.639 (not significant), fast higher on 50% of captions.",
+      "Retrieval top-1 among 200 (B/32): 88% -> 90%; top-5: 99% -> 100%.",
+      "Seed diversity: 0.173 -> 0.168.",
+      "Category (n >= 20): largest gain 'vehicles' +0.50, largest loss 'color word' -0.32.",
+      "Cost: 6.76 -> 2.85 s/image (0.42x)."
+    ],
+    "lora vs base": [
+      "Distribution: FID 147.4 -> 149.0 (floor 143.2); KID x1000 6.36 -> 7.83 (smaller than 2 subset sd = 6.15); IS 10.90 -> 11.16.",
+      "Alignment, CLIP B32: mean \u0394 +0.10 [-0.17, +0.36], Wilcoxon p = 0.0715 (not significant), lora higher on 57% of captions.",
+      "Alignment, CLIP L14: mean \u0394 +0.15 [-0.13, +0.44], Wilcoxon p = 0.589 (not significant), lora higher on 52% of captions.",
+      "Retrieval top-1 among 200 (B/32): 88% -> 85%; top-5: 99% -> 99%.",
+      "Seed diversity: 0.173 -> 0.169.",
+      "Category (n >= 20): largest gain 'indoor scene' +0.81, largest loss 'animals' -0.63.",
+      "Cost: 6.76 -> 6.87 s/image (1.02x)."
+    ],
+    "lora training cost": [
+      "38.07 min, 1.523 s/step, peak 4526.1 MB, 795,648 trainable parameters."
+    ],
+    "real photos (ceiling)": [
+      "CLIP B/32 30.37, L/14 26.02, top-1 among 200 72%, IS 10.24, FID floor 143.16."
+    ]
+  },
+  "lora_training": {
+    "config": {
+      "max_steps": 1500,
+      "batch_size": 4,
+      "grad_accum": 1,
+      "lr": 0.0001,
+      "warmup_steps": 100,
+      "min_lr_ratio": 0.1,
+      "weight_decay": 0.01,
+      "max_grad_norm": 1.0,
+      "rank": 8,
+      "alpha": 8,
+      "target_modules": [
+        "attn2.to_q",
+        "attn2.to_k",
+        "attn2.to_v",
+        "attn2.to_out.0"
+      ],
+      "caption_dropout": 0.1,
+      "resolution": 512,
+      "seed": 42,
+      "gradient_checkpointing": true,
+      "num_workers": 2,
+      "log_every": 10,
+      "val_every": 100,
+      "sample_every": 500,
+      "sample_steps": 30,
+      "val_timesteps": [
+        100,
+        300,
+        500,
+        700,
+        900
+      ]
+    },
+    "lora": {
+      "rank": 8,
+      "alpha": 8,
+      "target_modules": [
+        "attn2.to_q",
+        "attn2.to_k",
+        "attn2.to_v",
+        "attn2.to_out.0"
+      ],
+      "base_model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "steps": 1500,
+      "trainable_params": 795648,
+      "peft_config": {
+        "r": 8,
+        "lora_alpha": 8
+      }
+    },
+    "train_images": 2400,
+    "val_images": 20,
+    "epochs": 2.5,
+    "train_minutes": 38.07,
+    "sec_per_step": 1.523,
+    "peak_memory_mb": 4526.1,
+    "val_loss_start": 0.149215966463089,
+    "val_loss_end": 0.14904506504535675,
+    "instability_events": [],
+    "environment": {
+      "python": "3.13.16",
+      "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "torch": "2.8.0",
+      "diffusers": "0.36.0",
+      "transformers": "4.57.6",
+      "peft": "0.17.1",
+      "accelerate": "1.10.1",
+      "safetensors": "0.7.0",
+      "gpu": "Tesla T4",
+      "gpu_memory_gb": 14.6,
+      "cuda": "12.8"
+    }
+  },
+  "environment": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch": "2.8.0",
+    "diffusers": "0.36.0",
+    "transformers": "4.57.6",
+    "peft": "0.17.1",
+    "accelerate": "1.10.1",
+    "safetensors": "0.7.0",
+    "gpu": "Tesla T4",
+    "gpu_memory_gb": 14.6,
+    "cuda": "12.8"
+  }
+}
