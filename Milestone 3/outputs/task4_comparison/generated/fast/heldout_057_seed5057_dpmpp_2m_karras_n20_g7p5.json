@@ -1,0 +1,50 @@
+{
+  "prompt_id": "heldout_057",
+  "prompt": "An older man wearing glasses looking off towards his right.",
+  "seed": 5057,
+  "seed_offset": 0,
+  "sampler": "dpmpp_2m_karras",
+  "steps": 20,
+  "guidance_scale": 7.5,
+  "model_variant": "fast",
+  "coco_image_id": 452348,
+  "image": "heldout_057_seed5057_dpmpp_2m_karras_n20_g7p5.png",
+  "model_id": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "dtype": "torch.float16",
+  "settings": {
+    "sampler": "dpmpp_2m_karras",
+    "scheduler_class": "DPMSolverMultistepScheduler",
+    "num_inference_steps": 20,
+    "guidance_scale": 7.5,
+    "height": 512,
+    "width": 512,
+    "negative_prompt": "",
+    "eta": null,
+    "scheduler_overrides": {},
+    "unet_passes_per_step": 2
+  },
+  "timings": {
+    "encode_s": 0.019,
+    "denoise_s": 10.387,
+    "decode_s": 0.935,
+    "total_s": 11.34,
+    "per_image_s": 2.835,
+    "batch_size": 4
+  },
+  "peak_memory_mb": 4511.4,
+  "environment": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch": "2.8.0",
+    "diffusers": "0.36.0",
+    "transformers": "4.57.6",
+    "peft": "0.17.1",
+    "accelerate": "1.10.1",
+    "safetensors": "0.7.0",
+    "gpu": "Tesla T4",
+    "gpu_memory_gb": 14.6,
+    "cuda": "12.8"
+  },
+  "variant_weights": "pretrained",
+  "lora_weights": null
+}
