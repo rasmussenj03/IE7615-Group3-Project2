@@ -1,0 +1,4436 @@
+{
+  "split_seed": 42,
+  "source": "Milestone 1/coco_export/labels.json (COCO 2017 train, curated 3,000)",
+  "prompt_items": [
+    {
+      "prompt_id": "prompt_01",
+      "prompt": "there is a large book shelf in this living room",
+      "seed": 1001,
+      "is_baseline_prompt": true,
+      "coco_image_id": 439143,
+      "real_image": "images/002619.png",
+      "file_name": "000000439143.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "prompt_id": "prompt_02",
+      "prompt": "A man riding on the back of a brown horse through a lush green field.",
+      "seed": 1002,
+      "is_baseline_prompt": true,
+      "coco_image_id": 357601,
+      "real_image": "images/000456.png",
+      "file_name": "000000357601.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "prompt_03",
+      "prompt": "A hot dog with sour kraut on a plate.",
+      "seed": 1003,
+      "is_baseline_prompt": true,
+      "coco_image_id": 5692,
+      "real_image": "images/000102.png",
+      "file_name": "000000005692.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "prompt_04",
+      "prompt": "there is various healthy vegetables on a plate",
+      "seed": 1004,
+      "is_baseline_prompt": true,
+      "coco_image_id": 531374,
+      "real_image": "images/001126.png",
+      "file_name": "000000531374.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "prompt_05",
+      "prompt": "A house is empty with no one in it.",
+      "seed": 1005,
+      "is_baseline_prompt": true,
+      "coco_image_id": 85836,
+      "real_image": "images/001003.png",
+      "file_name": "000000085836.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "prompt_06",
+      "prompt": "A gray cat laying on top of a wooden book shelf.",
+      "seed": 1006,
+      "is_baseline_prompt": true,
+      "coco_image_id": 546378,
+      "real_image": "images/000914.png",
+      "file_name": "000000546378.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "prompt_07",
+      "prompt": "A MAN IS PLAYING ON THE BEACH WITH A FRIEND",
+      "seed": 1007,
+      "is_baseline_prompt": true,
+      "coco_image_id": 104221,
+      "real_image": "images/000571.png",
+      "file_name": "000000104221.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "prompt_08",
+      "prompt": "A green truck cake sitting on top of a table.",
+      "seed": 1008,
+      "is_baseline_prompt": true,
+      "coco_image_id": 214975,
+      "real_image": "images/000419.png",
+      "file_name": "000000214975.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "prompt_09",
+      "prompt": "A red double decker bus parked in front of a bus depot.",
+      "seed": 1009,
+      "is_baseline_prompt": true,
+      "coco_image_id": 576012,
+      "real_image": "images/002771.png",
+      "file_name": "000000576012.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "prompt_10",
+      "prompt": "Three people sitting down together for a meal.",
+      "seed": 1010,
+      "is_baseline_prompt": true,
+      "coco_image_id": 578369,
+      "real_image": "images/002233.png",
+      "file_name": "000000578369.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "prompt_11",
+      "prompt": "Three zebras in the sun in their enclosure.",
+      "seed": 1011,
+      "is_baseline_prompt": true,
+      "coco_image_id": 462052,
+      "real_image": "images/000356.png",
+      "file_name": "000000462052.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "prompt_12",
+      "prompt": "a doll is sitting next to some pastries on a tray",
+      "seed": 1012,
+      "is_baseline_prompt": true,
+      "coco_image_id": 353494,
+      "real_image": "images/002418.png",
+      "file_name": "000000353494.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "prompt_id": "prompt_13",
+      "prompt": "A pizza buffet with one slice taken out of a pizza.",
+      "seed": 1013,
+      "is_baseline_prompt": true,
+      "coco_image_id": 384983,
+      "real_image": "images/001728.png",
+      "file_name": "000000384983.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "prompt_14",
+      "prompt": "A woman standing next to a dog with a red frisbee in it's mouth.",
+      "seed": 1014,
+      "is_baseline_prompt": true,
+      "coco_image_id": 396684,
+      "real_image": "images/000130.png",
+      "file_name": "000000396684.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "prompt_15",
+      "prompt": "A traffic light is flashing the color green.",
+      "seed": 1015,
+      "is_baseline_prompt": true,
+      "coco_image_id": 500664,
+      "real_image": "images/000122.png",
+      "file_name": "000000500664.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "prompt_id": "prompt_16",
+      "prompt": "a picture of an old boat with a lot of people around it",
+      "seed": 1016,
+      "is_baseline_prompt": true,
+      "coco_image_id": 307462,
+      "real_image": "images/000383.png",
+      "file_name": "000000307462.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "prompt_17",
+      "prompt": "A man fixing the inside of a toilet",
+      "seed": 1017,
+      "is_baseline_prompt": true,
+      "coco_image_id": 369478,
+      "real_image": "images/000895.png",
+      "file_name": "000000369478.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "prompt_18",
+      "prompt": "A group of men in blue and red jerseys eating from a cake.",
+      "seed": 1018,
+      "is_baseline_prompt": true,
+      "coco_image_id": 55385,
+      "real_image": "images/000952.png",
+      "file_name": "000000055385.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "prompt_19",
+      "prompt": "A man with a brown bag and blue jacket stands by a train that is moving.",
+      "seed": 1019,
+      "is_baseline_prompt": true,
+      "coco_image_id": 503585,
+      "real_image": "images/002069.png",
+      "file_name": "000000503585.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "prompt_20",
+      "prompt": "A player swings a cricket bat on the playing field.",
+      "seed": 1020,
+      "is_baseline_prompt": true,
+      "coco_image_id": 376912,
+      "real_image": "images/002465.png",
+      "file_name": "000000376912.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_020",
+      "prompt": "Three green metal benches showing above a flooded area.",
+      "seed": 5020,
+      "is_baseline_prompt": false,
+      "coco_image_id": 127006,
+      "real_image": "images/001646.png",
+      "file_name": "000000127006.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_021",
+      "prompt": "A woman wearing a mink stole around her neck.",
+      "seed": 5021,
+      "is_baseline_prompt": false,
+      "coco_image_id": 70740,
+      "real_image": "images/001005.png",
+      "file_name": "000000070740.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_022",
+      "prompt": "A bicycle with a basket is parked at the side of a building",
+      "seed": 5022,
+      "is_baseline_prompt": false,
+      "coco_image_id": 14750,
+      "real_image": "images/002381.png",
+      "file_name": "000000014750.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_023",
+      "prompt": "Many cars are traveling along a city street.",
+      "seed": 5023,
+      "is_baseline_prompt": false,
+      "coco_image_id": 552032,
+      "real_image": "images/002311.png",
+      "file_name": "000000552032.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_024",
+      "prompt": "A white plate topped with lots of different kinds of food.",
+      "seed": 5024,
+      "is_baseline_prompt": false,
+      "coco_image_id": 124182,
+      "real_image": "images/001898.png",
+      "file_name": "000000124182.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_025",
+      "prompt": "A herd of sheep standing next to each other on a lush green field.",
+      "seed": 5025,
+      "is_baseline_prompt": false,
+      "coco_image_id": 99026,
+      "real_image": "images/000834.png",
+      "file_name": "000000099026.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "heldout_026",
+      "prompt": "A bike of some sort near a home.",
+      "seed": 5026,
+      "is_baseline_prompt": false,
+      "coco_image_id": 282624,
+      "real_image": "images/000833.png",
+      "file_name": "000000282624.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "heldout_027",
+      "prompt": "A box filled with six donuts of assorted flavors.",
+      "seed": 5027,
+      "is_baseline_prompt": false,
+      "coco_image_id": 341246,
+      "real_image": "images/001934.png",
+      "file_name": "000000341246.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_028",
+      "prompt": "Old photograph with young women holding tennis rackets.",
+      "seed": 5028,
+      "is_baseline_prompt": false,
+      "coco_image_id": 362281,
+      "real_image": "images/000898.png",
+      "file_name": "000000362281.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_029",
+      "prompt": "A snowboarder executes a high jump, holding the end of the board.",
+      "seed": 5029,
+      "is_baseline_prompt": false,
+      "coco_image_id": 118104,
+      "real_image": "images/001004.png",
+      "file_name": "000000118104.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_030",
+      "prompt": "A red empty railroad car with the number two on it",
+      "seed": 5030,
+      "is_baseline_prompt": false,
+      "coco_image_id": 57337,
+      "real_image": "images/002141.png",
+      "file_name": "000000057337.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_031",
+      "prompt": "A pizza with pepperoni and tomatoes on it sitting beside a spoon.",
+      "seed": 5031,
+      "is_baseline_prompt": false,
+      "coco_image_id": 280023,
+      "real_image": "images/000686.png",
+      "file_name": "000000280023.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_032",
+      "prompt": "Examples of baseball moribilia include bats, balls, mitts, and needles.",
+      "seed": 5032,
+      "is_baseline_prompt": false,
+      "coco_image_id": 477087,
+      "real_image": "images/001508.png",
+      "file_name": "000000477087.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "heldout_033",
+      "prompt": "A bedroom with storage space and queen sized bed",
+      "seed": 5033,
+      "is_baseline_prompt": false,
+      "coco_image_id": 35573,
+      "real_image": "images/001913.png",
+      "file_name": "000000035573.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_034",
+      "prompt": "A group of black bears together in an enclosure",
+      "seed": 5034,
+      "is_baseline_prompt": false,
+      "coco_image_id": 489209,
+      "real_image": "images/000756.png",
+      "file_name": "000000489209.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_035",
+      "prompt": "A group of people are posing for a picture together",
+      "seed": 5035,
+      "is_baseline_prompt": false,
+      "coco_image_id": 574248,
+      "real_image": "images/000601.png",
+      "file_name": "000000574248.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_036",
+      "prompt": "A skateboarder is at the top of a cement bowl.",
+      "seed": 5036,
+      "is_baseline_prompt": false,
+      "coco_image_id": 147865,
+      "real_image": "images/000802.png",
+      "file_name": "000000147865.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_037",
+      "prompt": "A sausage sandwich with onions, french fries and relish.",
+      "seed": 5037,
+      "is_baseline_prompt": false,
+      "coco_image_id": 274271,
+      "real_image": "images/000969.png",
+      "file_name": "000000274271.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_038",
+      "prompt": "A pizza sitting on top of a plate on a table.",
+      "seed": 5038,
+      "is_baseline_prompt": false,
+      "coco_image_id": 225891,
+      "real_image": "images/001990.png",
+      "file_name": "000000225891.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_039",
+      "prompt": "A road sign is next to a red traffic light.",
+      "seed": 5039,
+      "is_baseline_prompt": false,
+      "coco_image_id": 249404,
+      "real_image": "images/001164.png",
+      "file_name": "000000249404.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_040",
+      "prompt": "A clock tower next to a street and a body of water.",
+      "seed": 5040,
+      "is_baseline_prompt": false,
+      "coco_image_id": 209935,
+      "real_image": "images/002273.png",
+      "file_name": "000000209935.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "heldout_041",
+      "prompt": "A group of young men playing a game of frisbee.",
+      "seed": 5041,
+      "is_baseline_prompt": false,
+      "coco_image_id": 278101,
+      "real_image": "images/001140.png",
+      "file_name": "000000278101.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_042",
+      "prompt": "A man standing next to a woman near a street.",
+      "seed": 5042,
+      "is_baseline_prompt": false,
+      "coco_image_id": 575461,
+      "real_image": "images/000966.png",
+      "file_name": "000000575461.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_043",
+      "prompt": "Decals on the side of a car show one large cat and four small cats",
+      "seed": 5043,
+      "is_baseline_prompt": false,
+      "coco_image_id": 175500,
+      "real_image": "images/001537.png",
+      "file_name": "000000175500.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_044",
+      "prompt": "A bench sits between two trees in a flooded area.",
+      "seed": 5044,
+      "is_baseline_prompt": false,
+      "coco_image_id": 63147,
+      "real_image": "images/000954.png",
+      "file_name": "000000063147.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_045",
+      "prompt": "A lady in pink sitting on a bench next to a man standing in a beige suit.",
+      "seed": 5045,
+      "is_baseline_prompt": false,
+      "coco_image_id": 129690,
+      "real_image": "images/001944.png",
+      "file_name": "000000129690.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "heldout_046",
+      "prompt": "A group of three zebra standing next to a tree.",
+      "seed": 5046,
+      "is_baseline_prompt": false,
+      "coco_image_id": 202587,
+      "real_image": "images/002414.png",
+      "file_name": "000000202587.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "heldout_047",
+      "prompt": "A box filled with a dozen donuts covered in frosting.",
+      "seed": 5047,
+      "is_baseline_prompt": false,
+      "coco_image_id": 177148,
+      "real_image": "images/000880.png",
+      "file_name": "000000177148.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "heldout_048",
+      "prompt": "A plate full with mixed vegetables and sauce covered meat.",
+      "seed": 5048,
+      "is_baseline_prompt": false,
+      "coco_image_id": 214030,
+      "real_image": "images/000185.png",
+      "file_name": "000000214030.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_049",
+      "prompt": "a keyboard is on a table in front of a television",
+      "seed": 5049,
+      "is_baseline_prompt": false,
+      "coco_image_id": 5906,
+      "real_image": "images/002585.png",
+      "file_name": "000000005906.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_050",
+      "prompt": "A tiny kitchen has a microwave and a hot plate for cooking.",
+      "seed": 5050,
+      "is_baseline_prompt": false,
+      "coco_image_id": 200206,
+      "real_image": "images/001596.png",
+      "file_name": "000000200206.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_051",
+      "prompt": "A bathroom that is very dark for some reason.",
+      "seed": 5051,
+      "is_baseline_prompt": false,
+      "coco_image_id": 448537,
+      "real_image": "images/000503.png",
+      "file_name": "000000448537.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_052",
+      "prompt": "a man in red is sitting on a barrel",
+      "seed": 5052,
+      "is_baseline_prompt": false,
+      "coco_image_id": 517807,
+      "real_image": "images/000268.png",
+      "file_name": "000000517807.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_053",
+      "prompt": "a couple of teddy bears that has a wine bottle near by",
+      "seed": 5053,
+      "is_baseline_prompt": false,
+      "coco_image_id": 96769,
+      "real_image": "images/002802.png",
+      "file_name": "000000096769.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_054",
+      "prompt": "A bed sitting in a bedroom next to a lamp.",
+      "seed": 5054,
+      "is_baseline_prompt": false,
+      "coco_image_id": 537513,
+      "real_image": "images/001168.png",
+      "file_name": "000000537513.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_055",
+      "prompt": "A bird that is perched on a branch.",
+      "seed": 5055,
+      "is_baseline_prompt": false,
+      "coco_image_id": 367433,
+      "real_image": "images/000322.png",
+      "file_name": "000000367433.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_056",
+      "prompt": "Back end of a tractor trailer driving down a road.",
+      "seed": 5056,
+      "is_baseline_prompt": false,
+      "coco_image_id": 435839,
+      "real_image": "images/000960.png",
+      "file_name": "000000435839.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_057",
+      "prompt": "An older man wearing glasses looking off towards his right.",
+      "seed": 5057,
+      "is_baseline_prompt": false,
+      "coco_image_id": 452348,
+      "real_image": "images/000592.png",
+      "file_name": "000000452348.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_058",
+      "prompt": "A little boy eating his lunch at school.",
+      "seed": 5058,
+      "is_baseline_prompt": false,
+      "coco_image_id": 527834,
+      "real_image": "images/001474.png",
+      "file_name": "000000527834.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "heldout_059",
+      "prompt": "A couple of blue plastic containers filled with food.",
+      "seed": 5059,
+      "is_baseline_prompt": false,
+      "coco_image_id": 395030,
+      "real_image": "images/000021.png",
+      "file_name": "000000395030.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_060",
+      "prompt": "A close up of a person wearing a bow tie posing for a photo.",
+      "seed": 5060,
+      "is_baseline_prompt": false,
+      "coco_image_id": 345979,
+      "real_image": "images/002274.png",
+      "file_name": "000000345979.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_061",
+      "prompt": "A stop sign at an intersection, with Hammer time and a person's picture displayed on the sign",
+      "seed": 5061,
+      "is_baseline_prompt": false,
+      "coco_image_id": 242940,
+      "real_image": "images/001880.png",
+      "file_name": "000000242940.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_062",
+      "prompt": "A piece of pizza sitting next to a knife on a plate.",
+      "seed": 5062,
+      "is_baseline_prompt": false,
+      "coco_image_id": 423391,
+      "real_image": "images/000936.png",
+      "file_name": "000000423391.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_063",
+      "prompt": "A display in a grocery store filled with lots of fresh produce.",
+      "seed": 5063,
+      "is_baseline_prompt": false,
+      "coco_image_id": 220823,
+      "real_image": "images/001479.png",
+      "file_name": "000000220823.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_064",
+      "prompt": "A plate that has a piece of cake and ice cream on it.",
+      "seed": 5064,
+      "is_baseline_prompt": false,
+      "coco_image_id": 147309,
+      "real_image": "images/002485.png",
+      "file_name": "000000147309.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_065",
+      "prompt": "Two baby elephants standing in tall grass with an adult elephant.",
+      "seed": 5065,
+      "is_baseline_prompt": false,
+      "coco_image_id": 307932,
+      "real_image": "images/000040.png",
+      "file_name": "000000307932.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "heldout_066",
+      "prompt": "A large jet sitting on top of an airport tarmac.",
+      "seed": 5066,
+      "is_baseline_prompt": false,
+      "coco_image_id": 470797,
+      "real_image": "images/002663.png",
+      "file_name": "000000470797.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_067",
+      "prompt": "A banana cut into several pieces with the skin still on.",
+      "seed": 5067,
+      "is_baseline_prompt": false,
+      "coco_image_id": 72821,
+      "real_image": "images/001460.png",
+      "file_name": "000000072821.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_068",
+      "prompt": "A baseball pitcher about to throw a ball.",
+      "seed": 5068,
+      "is_baseline_prompt": false,
+      "coco_image_id": 550467,
+      "real_image": "images/002012.png",
+      "file_name": "000000550467.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_069",
+      "prompt": "A box with a pizza that is missing a piece in it.",
+      "seed": 5069,
+      "is_baseline_prompt": false,
+      "coco_image_id": 476380,
+      "real_image": "images/001803.png",
+      "file_name": "000000476380.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "heldout_070",
+      "prompt": "a bathroom with a toilet a sink a mirror and a shower",
+      "seed": 5070,
+      "is_baseline_prompt": false,
+      "coco_image_id": 504591,
+      "real_image": "images/002525.png",
+      "file_name": "000000504591.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_071",
+      "prompt": "A man standing in his tighty whities brushing his teeth.",
+      "seed": 5071,
+      "is_baseline_prompt": false,
+      "coco_image_id": 95867,
+      "real_image": "images/001264.png",
+      "file_name": "000000095867.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "heldout_072",
+      "prompt": "A group of men riding snow equipment on top of a slope.",
+      "seed": 5072,
+      "is_baseline_prompt": false,
+      "coco_image_id": 343282,
+      "real_image": "images/000705.png",
+      "file_name": "000000343282.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_073",
+      "prompt": "A cat sleeps on top of a laptop computer.",
+      "seed": 5073,
+      "is_baseline_prompt": false,
+      "coco_image_id": 237903,
+      "real_image": "images/002480.png",
+      "file_name": "000000237903.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_074",
+      "prompt": "A bedroom containing a bed without sheets and a dresser.",
+      "seed": 5074,
+      "is_baseline_prompt": false,
+      "coco_image_id": 573151,
+      "real_image": "images/002927.png",
+      "file_name": "000000573151.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_075",
+      "prompt": "An old white fridge with a big shiny metal handle.",
+      "seed": 5075,
+      "is_baseline_prompt": false,
+      "coco_image_id": 86797,
+      "real_image": "images/000561.png",
+      "file_name": "000000086797.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "heldout_076",
+      "prompt": "Two women playing tennis on a tennis court.",
+      "seed": 5076,
+      "is_baseline_prompt": false,
+      "coco_image_id": 398803,
+      "real_image": "images/000368.png",
+      "file_name": "000000398803.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_077",
+      "prompt": "A giraffe and a boar standing at the side of a pond.",
+      "seed": 5077,
+      "is_baseline_prompt": false,
+      "coco_image_id": 358048,
+      "real_image": "images/001427.png",
+      "file_name": "000000358048.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_078",
+      "prompt": "a bathroom with multiple stalls with doors and toilets",
+      "seed": 5078,
+      "is_baseline_prompt": false,
+      "coco_image_id": 486008,
+      "real_image": "images/000435.png",
+      "file_name": "000000486008.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_079",
+      "prompt": "A cake sitting on a wooden table has white frosting and four strawberries.",
+      "seed": 5079,
+      "is_baseline_prompt": false,
+      "coco_image_id": 564951,
+      "real_image": "images/002450.png",
+      "file_name": "000000564951.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_080",
+      "prompt": "A person riding a snowboard down snowy slope.",
+      "seed": 5080,
+      "is_baseline_prompt": false,
+      "coco_image_id": 413400,
+      "real_image": "images/002212.png",
+      "file_name": "000000413400.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_081",
+      "prompt": "The large bird is walking in the water.",
+      "seed": 5081,
+      "is_baseline_prompt": false,
+      "coco_image_id": 66519,
+      "real_image": "images/000445.png",
+      "file_name": "000000066519.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_082",
+      "prompt": "A train is in a station and is in black and white.",
+      "seed": 5082,
+      "is_baseline_prompt": false,
+      "coco_image_id": 482927,
+      "real_image": "images/002826.png",
+      "file_name": "000000482927.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_083",
+      "prompt": "A bunch of people outside by the water flying kites",
+      "seed": 5083,
+      "is_baseline_prompt": false,
+      "coco_image_id": 200796,
+      "real_image": "images/000437.png",
+      "file_name": "000000200796.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "heldout_084",
+      "prompt": "A man wearing a hat and a black jacket standing behind a colorful surfboard.",
+      "seed": 5084,
+      "is_baseline_prompt": false,
+      "coco_image_id": 49079,
+      "real_image": "images/002857.png",
+      "file_name": "000000049079.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_085",
+      "prompt": "A young skate boarder with the sun at his back.",
+      "seed": 5085,
+      "is_baseline_prompt": false,
+      "coco_image_id": 526232,
+      "real_image": "images/002137.png",
+      "file_name": "000000526232.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_086",
+      "prompt": "A pretty young lady wearing a baseball helmet and holding a bat.",
+      "seed": 5086,
+      "is_baseline_prompt": false,
+      "coco_image_id": 487649,
+      "real_image": "images/000581.png",
+      "file_name": "000000487649.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_087",
+      "prompt": "A little girl sitting on her dads back.",
+      "seed": 5087,
+      "is_baseline_prompt": false,
+      "coco_image_id": 117404,
+      "real_image": "images/000983.png",
+      "file_name": "000000117404.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "heldout_088",
+      "prompt": "a young female walking at night smoking and talking on her mobile phone",
+      "seed": 5088,
+      "is_baseline_prompt": false,
+      "coco_image_id": 340804,
+      "real_image": "images/002351.png",
+      "file_name": "000000340804.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_089",
+      "prompt": "A group of baseball players standing on top of a lush green field.",
+      "seed": 5089,
+      "is_baseline_prompt": false,
+      "coco_image_id": 304963,
+      "real_image": "images/000607.png",
+      "file_name": "000000304963.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_090",
+      "prompt": "A bathroom containing a toilet and a sink.",
+      "seed": 5090,
+      "is_baseline_prompt": false,
+      "coco_image_id": 43771,
+      "real_image": "images/002075.png",
+      "file_name": "000000043771.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_091",
+      "prompt": "A man performing a skateboarding trick on a skateboard ramp.",
+      "seed": 5091,
+      "is_baseline_prompt": false,
+      "coco_image_id": 384316,
+      "real_image": "images/000045.png",
+      "file_name": "000000384316.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_092",
+      "prompt": "a room with a bed and multiple items in it",
+      "seed": 5092,
+      "is_baseline_prompt": false,
+      "coco_image_id": 138871,
+      "real_image": "images/000811.png",
+      "file_name": "000000138871.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_093",
+      "prompt": "A man riding a motorcycle next to a woman driving an SUV",
+      "seed": 5093,
+      "is_baseline_prompt": false,
+      "coco_image_id": 252911,
+      "real_image": "images/000937.png",
+      "file_name": "000000252911.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_094",
+      "prompt": "Several skaters are skating and walking at a skate park.",
+      "seed": 5094,
+      "is_baseline_prompt": false,
+      "coco_image_id": 13285,
+      "real_image": "images/001923.png",
+      "file_name": "000000013285.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_095",
+      "prompt": "Woman placing a dog on a white and yellow surfboard.",
+      "seed": 5095,
+      "is_baseline_prompt": false,
+      "coco_image_id": 565479,
+      "real_image": "images/002068.png",
+      "file_name": "000000565479.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "heldout_096",
+      "prompt": "Two wooden benches with a tree in background.",
+      "seed": 5096,
+      "is_baseline_prompt": false,
+      "coco_image_id": 500559,
+      "real_image": "images/001313.png",
+      "file_name": "000000500559.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_097",
+      "prompt": "A large bathroom with golden walls, a pink sink, a pink commode and a pink bathtub.",
+      "seed": 5097,
+      "is_baseline_prompt": false,
+      "coco_image_id": 112235,
+      "real_image": "images/000087.png",
+      "file_name": "000000112235.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_098",
+      "prompt": "A professional baseball player in batting stance with bullpen in background.",
+      "seed": 5098,
+      "is_baseline_prompt": false,
+      "coco_image_id": 155312,
+      "real_image": "images/001456.png",
+      "file_name": "000000155312.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_099",
+      "prompt": "This lady is ready for her slice of cake.",
+      "seed": 5099,
+      "is_baseline_prompt": false,
+      "coco_image_id": 252179,
+      "real_image": "images/000622.png",
+      "file_name": "000000252179.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_100",
+      "prompt": "Green lit tree standing over a red phone booth.",
+      "seed": 5100,
+      "is_baseline_prompt": false,
+      "coco_image_id": 557848,
+      "real_image": "images/000510.png",
+      "file_name": "000000557848.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_101",
+      "prompt": "A train traveling over a river on top of a bridge.",
+      "seed": 5101,
+      "is_baseline_prompt": false,
+      "coco_image_id": 266689,
+      "real_image": "images/000906.png",
+      "file_name": "000000266689.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_102",
+      "prompt": "Youth baseball game in urban park setting with adults looking on.",
+      "seed": 5102,
+      "is_baseline_prompt": false,
+      "coco_image_id": 65518,
+      "real_image": "images/000916.png",
+      "file_name": "000000065518.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_103",
+      "prompt": "a large tortoiseshell cal sleeps on the back of a green chair",
+      "seed": 5103,
+      "is_baseline_prompt": false,
+      "coco_image_id": 580427,
+      "real_image": "images/000869.png",
+      "file_name": "000000580427.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_104",
+      "prompt": "Lady posing with two horses standing on a street.",
+      "seed": 5104,
+      "is_baseline_prompt": false,
+      "coco_image_id": 581326,
+      "real_image": "images/000544.png",
+      "file_name": "000000581326.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_105",
+      "prompt": "A man sitting on a box on a walkway in a busy city.",
+      "seed": 5105,
+      "is_baseline_prompt": false,
+      "coco_image_id": 109486,
+      "real_image": "images/002132.png",
+      "file_name": "000000109486.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_106",
+      "prompt": "A sandwich on a plate with a salad",
+      "seed": 5106,
+      "is_baseline_prompt": false,
+      "coco_image_id": 225215,
+      "real_image": "images/002696.png",
+      "file_name": "000000225215.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_107",
+      "prompt": "the bathroom has a white tub and black wall",
+      "seed": 5107,
+      "is_baseline_prompt": false,
+      "coco_image_id": 43340,
+      "real_image": "images/001838.png",
+      "file_name": "000000043340.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_108",
+      "prompt": "A fruit stand with piles of oranges and a few melons.",
+      "seed": 5108,
+      "is_baseline_prompt": false,
+      "coco_image_id": 223599,
+      "real_image": "images/000698.png",
+      "file_name": "000000223599.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_109",
+      "prompt": "there are two apples next to bananas in a basket",
+      "seed": 5109,
+      "is_baseline_prompt": false,
+      "coco_image_id": 357925,
+      "real_image": "images/002268.png",
+      "file_name": "000000357925.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_110",
+      "prompt": "A bathroom with a tiled floor and a sink.",
+      "seed": 5110,
+      "is_baseline_prompt": false,
+      "coco_image_id": 422916,
+      "real_image": "images/002295.png",
+      "file_name": "000000422916.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_111",
+      "prompt": "A person who is sitting on a bench with pigeons around them.",
+      "seed": 5111,
+      "is_baseline_prompt": false,
+      "coco_image_id": 539791,
+      "real_image": "images/002625.png",
+      "file_name": "000000539791.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_112",
+      "prompt": "A small white bed sitting up against a wall next to a night stand.",
+      "seed": 5112,
+      "is_baseline_prompt": false,
+      "coco_image_id": 80857,
+      "real_image": "images/002300.png",
+      "file_name": "000000080857.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_113",
+      "prompt": "A man holding a football on a grassy field",
+      "seed": 5113,
+      "is_baseline_prompt": false,
+      "coco_image_id": 405762,
+      "real_image": "images/000940.png",
+      "file_name": "000000405762.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_114",
+      "prompt": "A MAN WEARING A SUIT AND A TIE STARING",
+      "seed": 5114,
+      "is_baseline_prompt": false,
+      "coco_image_id": 542388,
+      "real_image": "images/002916.png",
+      "file_name": "000000542388.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_115",
+      "prompt": "A lady is doing the dishes and posing for the camera.",
+      "seed": 5115,
+      "is_baseline_prompt": false,
+      "coco_image_id": 276077,
+      "real_image": "images/001470.png",
+      "file_name": "000000276077.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_116",
+      "prompt": "A room with a table, chairs, oven and pots.",
+      "seed": 5116,
+      "is_baseline_prompt": false,
+      "coco_image_id": 481710,
+      "real_image": "images/002122.png",
+      "file_name": "000000481710.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_117",
+      "prompt": "A couple in wedding attire embracing next to a food truck.",
+      "seed": 5117,
+      "is_baseline_prompt": false,
+      "coco_image_id": 162087,
+      "real_image": "images/000186.png",
+      "file_name": "000000162087.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_118",
+      "prompt": "A black and a white laptop placed beside each other on a table.",
+      "seed": 5118,
+      "is_baseline_prompt": false,
+      "coco_image_id": 187939,
+      "real_image": "images/000483.png",
+      "file_name": "000000187939.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "heldout_119",
+      "prompt": "A boat floating past a bridge on a river.",
+      "seed": 5119,
+      "is_baseline_prompt": false,
+      "coco_image_id": 279395,
+      "real_image": "images/001465.png",
+      "file_name": "000000279395.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_120",
+      "prompt": "A person windsurfing on white board next to trees.",
+      "seed": 5120,
+      "is_baseline_prompt": false,
+      "coco_image_id": 326811,
+      "real_image": "images/002018.png",
+      "file_name": "000000326811.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_121",
+      "prompt": "A small elephant standing next to a bush.",
+      "seed": 5121,
+      "is_baseline_prompt": false,
+      "coco_image_id": 384333,
+      "real_image": "images/000576.png",
+      "file_name": "000000384333.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "heldout_122",
+      "prompt": "A mixture of frames with crayons describing color.",
+      "seed": 5122,
+      "is_baseline_prompt": false,
+      "coco_image_id": 133496,
+      "real_image": "images/002154.png",
+      "file_name": "000000133496.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_123",
+      "prompt": "A living room with three sofas and a unique carpet.",
+      "seed": 5123,
+      "is_baseline_prompt": false,
+      "coco_image_id": 300407,
+      "real_image": "images/002946.png",
+      "file_name": "000000300407.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_124",
+      "prompt": "Some people standing next to a brown horse on grass",
+      "seed": 5124,
+      "is_baseline_prompt": false,
+      "coco_image_id": 528020,
+      "real_image": "images/001558.png",
+      "file_name": "000000528020.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_125",
+      "prompt": "A white and black plane flying with sky in background.",
+      "seed": 5125,
+      "is_baseline_prompt": false,
+      "coco_image_id": 512438,
+      "real_image": "images/000064.png",
+      "file_name": "000000512438.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_126",
+      "prompt": "A woman standing next to a bike with a crate on it carrying a dog.",
+      "seed": 5126,
+      "is_baseline_prompt": false,
+      "coco_image_id": 183197,
+      "real_image": "images/002669.png",
+      "file_name": "000000183197.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_127",
+      "prompt": "a train on a track near a building",
+      "seed": 5127,
+      "is_baseline_prompt": false,
+      "coco_image_id": 74937,
+      "real_image": "images/002598.png",
+      "file_name": "000000074937.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "heldout_128",
+      "prompt": "A girl riding in a raft on a lake surrounded by mountains.",
+      "seed": 5128,
+      "is_baseline_prompt": false,
+      "coco_image_id": 126947,
+      "real_image": "images/002709.png",
+      "file_name": "000000126947.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_129",
+      "prompt": "A man, a beer and what is left of a large pizza.",
+      "seed": 5129,
+      "is_baseline_prompt": false,
+      "coco_image_id": 410331,
+      "real_image": "images/000839.png",
+      "file_name": "000000410331.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_130",
+      "prompt": "Windsurfers on the water, their parachutes high in the air",
+      "seed": 5130,
+      "is_baseline_prompt": false,
+      "coco_image_id": 5210,
+      "real_image": "images/001617.png",
+      "file_name": "000000005210.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_131",
+      "prompt": "A little girl getting ready to kick a soccer ball.",
+      "seed": 5131,
+      "is_baseline_prompt": false,
+      "coco_image_id": 487898,
+      "real_image": "images/000352.png",
+      "file_name": "000000487898.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_132",
+      "prompt": "a person standing near a table wit ha cake",
+      "seed": 5132,
+      "is_baseline_prompt": false,
+      "coco_image_id": 104234,
+      "real_image": "images/001430.png",
+      "file_name": "000000104234.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "heldout_133",
+      "prompt": "A small bathroom that is black and white.",
+      "seed": 5133,
+      "is_baseline_prompt": false,
+      "coco_image_id": 29226,
+      "real_image": "images/000567.png",
+      "file_name": "000000029226.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_134",
+      "prompt": "A man is in the middle of serving in a tennis match.",
+      "seed": 5134,
+      "is_baseline_prompt": false,
+      "coco_image_id": 410343,
+      "real_image": "images/001127.png",
+      "file_name": "000000410343.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_135",
+      "prompt": "Train track running alongside a mountain with an orange train car in distance.",
+      "seed": 5135,
+      "is_baseline_prompt": false,
+      "coco_image_id": 508996,
+      "real_image": "images/000163.png",
+      "file_name": "000000508996.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_136",
+      "prompt": "An old woodie parked on top of a lush green field.",
+      "seed": 5136,
+      "is_baseline_prompt": false,
+      "coco_image_id": 514127,
+      "real_image": "images/000000.png",
+      "file_name": "000000514127.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_137",
+      "prompt": "There are two plates one has salad and the other has vegetables",
+      "seed": 5137,
+      "is_baseline_prompt": false,
+      "coco_image_id": 563513,
+      "real_image": "images/001778.png",
+      "file_name": "000000563513.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "heldout_138",
+      "prompt": "Birds are walking by green benches on a brick sidewalk.",
+      "seed": 5138,
+      "is_baseline_prompt": false,
+      "coco_image_id": 346026,
+      "real_image": "images/002505.png",
+      "file_name": "000000346026.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_139",
+      "prompt": "A bottle of water that is sitting on a counter top.",
+      "seed": 5139,
+      "is_baseline_prompt": false,
+      "coco_image_id": 569716,
+      "real_image": "images/001841.png",
+      "file_name": "000000569716.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "heldout_140",
+      "prompt": "A cat is napping on a desk in the sunlight.",
+      "seed": 5140,
+      "is_baseline_prompt": false,
+      "coco_image_id": 44545,
+      "real_image": "images/000547.png",
+      "file_name": "000000044545.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_141",
+      "prompt": "A side view mirror on a motor bike.",
+      "seed": 5141,
+      "is_baseline_prompt": false,
+      "coco_image_id": 331982,
+      "real_image": "images/001122.png",
+      "file_name": "000000331982.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_142",
+      "prompt": "A fire hydrant looks old and rusty on the sidewalk.",
+      "seed": 5142,
+      "is_baseline_prompt": false,
+      "coco_image_id": 368768,
+      "real_image": "images/000009.png",
+      "file_name": "000000368768.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "heldout_143",
+      "prompt": "a man in all black clothes skiing in the snow",
+      "seed": 5143,
+      "is_baseline_prompt": false,
+      "coco_image_id": 402891,
+      "real_image": "images/002868.png",
+      "file_name": "000000402891.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_144",
+      "prompt": "A bunch of street signs in the middle of the night",
+      "seed": 5144,
+      "is_baseline_prompt": false,
+      "coco_image_id": 132621,
+      "real_image": "images/001852.png",
+      "file_name": "000000132621.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_145",
+      "prompt": "A very large silver jetliner sitting on a tarmac.",
+      "seed": 5145,
+      "is_baseline_prompt": false,
+      "coco_image_id": 511146,
+      "real_image": "images/002291.png",
+      "file_name": "000000511146.jpg",
+      "license": "No known copyright restrictions"
+    },
+    {
+      "prompt_id": "heldout_146",
+      "prompt": "Two identical triangle shaped clocks with many numbers",
+      "seed": 5146,
+      "is_baseline_prompt": false,
+      "coco_image_id": 390365,
+      "real_image": "images/001679.png",
+      "file_name": "000000390365.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_147",
+      "prompt": "a black and white photo close up of two zebras",
+      "seed": 5147,
+      "is_baseline_prompt": false,
+      "coco_image_id": 219313,
+      "real_image": "images/001384.png",
+      "file_name": "000000219313.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_148",
+      "prompt": "A man and baby are by an oversize teddy bear.",
+      "seed": 5148,
+      "is_baseline_prompt": false,
+      "coco_image_id": 306749,
+      "real_image": "images/000896.png",
+      "file_name": "000000306749.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "heldout_149",
+      "prompt": "Small street with cars and signs pointing to health services and a funeral.",
+      "seed": 5149,
+      "is_baseline_prompt": false,
+      "coco_image_id": 229301,
+      "real_image": "images/001784.png",
+      "file_name": "000000229301.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_150",
+      "prompt": "A close up of a wrist watch with focus on the date.",
+      "seed": 5150,
+      "is_baseline_prompt": false,
+      "coco_image_id": 22958,
+      "real_image": "images/002526.png",
+      "file_name": "000000022958.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_151",
+      "prompt": "A small black kitten scratching at a shoe.",
+      "seed": 5151,
+      "is_baseline_prompt": false,
+      "coco_image_id": 367401,
+      "real_image": "images/001060.png",
+      "file_name": "000000367401.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_152",
+      "prompt": "Two giraffes outside grazing the tops of trees.",
+      "seed": 5152,
+      "is_baseline_prompt": false,
+      "coco_image_id": 18425,
+      "real_image": "images/001071.png",
+      "file_name": "000000018425.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_153",
+      "prompt": "An airport vehicle guides a passenger airplane toward its gate.",
+      "seed": 5153,
+      "is_baseline_prompt": false,
+      "coco_image_id": 538285,
+      "real_image": "images/000560.png",
+      "file_name": "000000538285.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_154",
+      "prompt": "A woman talks her bicycle beside a dog.",
+      "seed": 5154,
+      "is_baseline_prompt": false,
+      "coco_image_id": 79912,
+      "real_image": "images/001842.png",
+      "file_name": "000000079912.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_155",
+      "prompt": "A Yamaha two wheeled vechicle with a cat sleeping on top of it",
+      "seed": 5155,
+      "is_baseline_prompt": false,
+      "coco_image_id": 556500,
+      "real_image": "images/002368.png",
+      "file_name": "000000556500.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_156",
+      "prompt": "A group of people standing around a table.",
+      "seed": 5156,
+      "is_baseline_prompt": false,
+      "coco_image_id": 80654,
+      "real_image": "images/002929.png",
+      "file_name": "000000080654.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_157",
+      "prompt": "A tray with a huge portion of food near a drink.",
+      "seed": 5157,
+      "is_baseline_prompt": false,
+      "coco_image_id": 268715,
+      "real_image": "images/001750.png",
+      "file_name": "000000268715.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_158",
+      "prompt": "A street sign on the side of of a wooded area.",
+      "seed": 5158,
+      "is_baseline_prompt": false,
+      "coco_image_id": 226629,
+      "real_image": "images/001371.png",
+      "file_name": "000000226629.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_159",
+      "prompt": "A man with piece of cake and a spoon sticking out of the top of the cake.",
+      "seed": 5159,
+      "is_baseline_prompt": false,
+      "coco_image_id": 90139,
+      "real_image": "images/001751.png",
+      "file_name": "000000090139.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_160",
+      "prompt": "A man smiles as he touches a bunch of bananas.",
+      "seed": 5160,
+      "is_baseline_prompt": false,
+      "coco_image_id": 277129,
+      "real_image": "images/001306.png",
+      "file_name": "000000277129.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_161",
+      "prompt": "A stone bench sits beside a trail on the side of a hill.",
+      "seed": 5161,
+      "is_baseline_prompt": false,
+      "coco_image_id": 146722,
+      "real_image": "images/001836.png",
+      "file_name": "000000146722.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "heldout_162",
+      "prompt": "A red stop sign sitting next to a large body of water.",
+      "seed": 5162,
+      "is_baseline_prompt": false,
+      "coco_image_id": 97260,
+      "real_image": "images/002320.png",
+      "file_name": "000000097260.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_163",
+      "prompt": "A GIRL IS HITTING A TENNIS BALL ON THE COURT",
+      "seed": 5163,
+      "is_baseline_prompt": false,
+      "coco_image_id": 320609,
+      "real_image": "images/001861.png",
+      "file_name": "000000320609.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_164",
+      "prompt": "A man riding a surfboard on a wave in the ocean.",
+      "seed": 5164,
+      "is_baseline_prompt": false,
+      "coco_image_id": 7535,
+      "real_image": "images/002193.png",
+      "file_name": "000000007535.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_165",
+      "prompt": "A group of people on a beach flying kites.",
+      "seed": 5165,
+      "is_baseline_prompt": false,
+      "coco_image_id": 41997,
+      "real_image": "images/002599.png",
+      "file_name": "000000041997.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_166",
+      "prompt": "a old train that is parked on a old track",
+      "seed": 5166,
+      "is_baseline_prompt": false,
+      "coco_image_id": 13901,
+      "real_image": "images/001702.png",
+      "file_name": "000000013901.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_167",
+      "prompt": "A bunch of remote controls and game controllers.",
+      "seed": 5167,
+      "is_baseline_prompt": false,
+      "coco_image_id": 100926,
+      "real_image": "images/001609.png",
+      "file_name": "000000100926.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_168",
+      "prompt": "Model train locomotive on track in small village display.",
+      "seed": 5168,
+      "is_baseline_prompt": false,
+      "coco_image_id": 512961,
+      "real_image": "images/002647.png",
+      "file_name": "000000512961.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_169",
+      "prompt": "A pizza sitting on top of a white plate on a wooden table.",
+      "seed": 5169,
+      "is_baseline_prompt": false,
+      "coco_image_id": 448897,
+      "real_image": "images/001536.png",
+      "file_name": "000000448897.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "heldout_170",
+      "prompt": "A green stop light is at the corner of Evergreen.",
+      "seed": 5170,
+      "is_baseline_prompt": false,
+      "coco_image_id": 119423,
+      "real_image": "images/002677.png",
+      "file_name": "000000119423.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_171",
+      "prompt": "A black desk with a desktop computer monitor and keyboard sitting on top of it.",
+      "seed": 5171,
+      "is_baseline_prompt": false,
+      "coco_image_id": 154423,
+      "real_image": "images/002324.png",
+      "file_name": "000000154423.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_172",
+      "prompt": "An old black and white photograph of a man with a \"Cats & Dogs Meat\" pull cart, with a line of cats and dogs waiting for a treat.",
+      "seed": 5172,
+      "is_baseline_prompt": false,
+      "coco_image_id": 434765,
+      "real_image": "images/002195.png",
+      "file_name": "000000434765.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_173",
+      "prompt": "Two baby elephants touching trunks surrounded by three adult elephants",
+      "seed": 5173,
+      "is_baseline_prompt": false,
+      "coco_image_id": 102842,
+      "real_image": "images/000539.png",
+      "file_name": "000000102842.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_174",
+      "prompt": "The large six wheel truck has two tires strapped on it's bed.",
+      "seed": 5174,
+      "is_baseline_prompt": false,
+      "coco_image_id": 272219,
+      "real_image": "images/001577.png",
+      "file_name": "000000272219.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_175",
+      "prompt": "A baseball player swinging a bat near home plate.",
+      "seed": 5175,
+      "is_baseline_prompt": false,
+      "coco_image_id": 142098,
+      "real_image": "images/002723.png",
+      "file_name": "000000142098.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_176",
+      "prompt": "Three doughnuts arranged on two plates on a table.",
+      "seed": 5176,
+      "is_baseline_prompt": false,
+      "coco_image_id": 254032,
+      "real_image": "images/001726.png",
+      "file_name": "000000254032.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_177",
+      "prompt": "A woman sitting on a bed smiling and holding a laptop.",
+      "seed": 5177,
+      "is_baseline_prompt": false,
+      "coco_image_id": 104999,
+      "real_image": "images/000369.png",
+      "file_name": "000000104999.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_178",
+      "prompt": "A white dog with it's head hanging out of the side of a window.",
+      "seed": 5178,
+      "is_baseline_prompt": false,
+      "coco_image_id": 179331,
+      "real_image": "images/000558.png",
+      "file_name": "000000179331.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_179",
+      "prompt": "Many people are skiing down a big snowy hill.",
+      "seed": 5179,
+      "is_baseline_prompt": false,
+      "coco_image_id": 278692,
+      "real_image": "images/002330.png",
+      "file_name": "000000278692.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_180",
+      "prompt": "Four snowboarders head in different directions on the snowy slope.",
+      "seed": 5180,
+      "is_baseline_prompt": false,
+      "coco_image_id": 55517,
+      "real_image": "images/002498.png",
+      "file_name": "000000055517.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_181",
+      "prompt": "A lush green field topped with animals grazing.",
+      "seed": 5181,
+      "is_baseline_prompt": false,
+      "coco_image_id": 349690,
+      "real_image": "images/000546.png",
+      "file_name": "000000349690.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_182",
+      "prompt": "A stoplight on a race course shows a red light.",
+      "seed": 5182,
+      "is_baseline_prompt": false,
+      "coco_image_id": 343066,
+      "real_image": "images/002008.png",
+      "file_name": "000000343066.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_183",
+      "prompt": "A long haired snowboarder poses standing with his board.",
+      "seed": 5183,
+      "is_baseline_prompt": false,
+      "coco_image_id": 256743,
+      "real_image": "images/000025.png",
+      "file_name": "000000256743.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_184",
+      "prompt": "A group of horses standing on th e beach",
+      "seed": 5184,
+      "is_baseline_prompt": false,
+      "coco_image_id": 305363,
+      "real_image": "images/002444.png",
+      "file_name": "000000305363.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_185",
+      "prompt": "A beautiful young woman catching a green frisbee.",
+      "seed": 5185,
+      "is_baseline_prompt": false,
+      "coco_image_id": 70156,
+      "real_image": "images/001622.png",
+      "file_name": "000000070156.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_186",
+      "prompt": "A man holding a tennis racquet while standing on a tennis court.",
+      "seed": 5186,
+      "is_baseline_prompt": false,
+      "coco_image_id": 512940,
+      "real_image": "images/001377.png",
+      "file_name": "000000512940.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_187",
+      "prompt": "Several heads of cattle are on an open field.",
+      "seed": 5187,
+      "is_baseline_prompt": false,
+      "coco_image_id": 412794,
+      "real_image": "images/002656.png",
+      "file_name": "000000412794.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_188",
+      "prompt": "A large submarine sandwich sitting on top of a white plastic bag.",
+      "seed": 5188,
+      "is_baseline_prompt": false,
+      "coco_image_id": 206048,
+      "real_image": "images/001173.png",
+      "file_name": "000000206048.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_189",
+      "prompt": "a public transit bus on a city street",
+      "seed": 5189,
+      "is_baseline_prompt": false,
+      "coco_image_id": 78410,
+      "real_image": "images/002716.png",
+      "file_name": "000000078410.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "heldout_190",
+      "prompt": "A red traffic light stopping traffic in street",
+      "seed": 5190,
+      "is_baseline_prompt": false,
+      "coco_image_id": 435764,
+      "real_image": "images/002798.png",
+      "file_name": "000000435764.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_191",
+      "prompt": "A soldier sitting at a desk using a laptop computer.",
+      "seed": 5191,
+      "is_baseline_prompt": false,
+      "coco_image_id": 131825,
+      "real_image": "images/000783.png",
+      "file_name": "000000131825.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "prompt_id": "heldout_192",
+      "prompt": "A toilet in the bathroom with a wheel in the window.",
+      "seed": 5192,
+      "is_baseline_prompt": false,
+      "coco_image_id": 393705,
+      "real_image": "images/001404.png",
+      "file_name": "000000393705.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "prompt_id": "heldout_193",
+      "prompt": "A set of three street signs attached to a metal pole.",
+      "seed": 5193,
+      "is_baseline_prompt": false,
+      "coco_image_id": 522013,
+      "real_image": "images/000403.png",
+      "file_name": "000000522013.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_194",
+      "prompt": "A glass of alcohol next to an open laptop computer.",
+      "seed": 5194,
+      "is_baseline_prompt": false,
+      "coco_image_id": 277831,
+      "real_image": "images/000254.png",
+      "file_name": "000000277831.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "heldout_195",
+      "prompt": "The blue city bus is parked beside a pole on the sidewalk.",
+      "seed": 5195,
+      "is_baseline_prompt": false,
+      "coco_image_id": 448633,
+      "real_image": "images/000072.png",
+      "file_name": "000000448633.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "prompt_id": "heldout_196",
+      "prompt": "A baseball batter is in his stance as he waits for the pitch.",
+      "seed": 5196,
+      "is_baseline_prompt": false,
+      "coco_image_id": 375282,
+      "real_image": "images/000082.png",
+      "file_name": "000000375282.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "heldout_197",
+      "prompt": "A woman looking at her phone next to a car being towed.",
+      "seed": 5197,
+      "is_baseline_prompt": false,
+      "coco_image_id": 38031,
+      "real_image": "images/001518.png",
+      "file_name": "000000038031.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "heldout_198",
+      "prompt": "A skateboarder performing a trick on a rail.",
+      "seed": 5198,
+      "is_baseline_prompt": false,
+      "coco_image_id": 275409,
+      "real_image": "images/000577.png",
+      "file_name": "000000275409.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "prompt_id": "heldout_199",
+      "prompt": "A plate with sandwiches and vegetables sitting side by side.",
+      "seed": 5199,
+      "is_baseline_prompt": false,
+      "coco_image_id": 172420,
+      "real_image": "images/001424.png",
+      "file_name": "000000172420.jpg",
+      "license": "Attribution-ShareAlike License"
+    }
+  ],
+  "reference_images": [
+    {
+      "coco_image_id": 405191,
+      "image": "images/001065.png",
+      "file_name": "000000405191.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 204463,
+      "image": "images/000603.png",
+      "file_name": "000000204463.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 260823,
+      "image": "images/000670.png",
+      "file_name": "000000260823.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 296711,
+      "image": "images/001602.png",
+      "file_name": "000000296711.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 387009,
+      "image": "images/000717.png",
+      "file_name": "000000387009.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 214984,
+      "image": "images/002040.png",
+      "file_name": "000000214984.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "coco_image_id": 530958,
+      "image": "images/002597.png",
+      "file_name": "000000530958.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 518215,
+      "image": "images/000203.png",
+      "file_name": "000000518215.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 531910,
+      "image": "images/002728.png",
+      "file_name": "000000531910.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 151833,
+      "image": "images/001405.png",
+      "file_name": "000000151833.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 531803,
+      "image": "images/001993.png",
+      "file_name": "000000531803.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 397166,
+      "image": "images/001573.png",
+      "file_name": "000000397166.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 265364,
+      "image": "images/002593.png",
+      "file_name": "000000265364.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "coco_image_id": 346121,
+      "image": "images/002514.png",
+      "file_name": "000000346121.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "coco_image_id": 533342,
+      "image": "images/000055.png",
+      "file_name": "000000533342.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 194579,
+      "image": "images/001274.png",
+      "file_name": "000000194579.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 405683,
+      "image": "images/001514.png",
+      "file_name": "000000405683.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 484007,
+      "image": "images/001704.png",
+      "file_name": "000000484007.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 231079,
+      "image": "images/001562.png",
+      "file_name": "000000231079.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "coco_image_id": 190991,
+      "image": "images/002271.png",
+      "file_name": "000000190991.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 445435,
+      "image": "images/002639.png",
+      "file_name": "000000445435.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 113309,
+      "image": "images/000018.png",
+      "file_name": "000000113309.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 541338,
+      "image": "images/001123.png",
+      "file_name": "000000541338.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 496606,
+      "image": "images/002830.png",
+      "file_name": "000000496606.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 288283,
+      "image": "images/000370.png",
+      "file_name": "000000288283.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 569190,
+      "image": "images/000473.png",
+      "file_name": "000000569190.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 33743,
+      "image": "images/001521.png",
+      "file_name": "000000033743.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 209275,
+      "image": "images/002893.png",
+      "file_name": "000000209275.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 1599,
+      "image": "images/002836.png",
+      "file_name": "000000001599.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 85956,
+      "image": "images/002731.png",
+      "file_name": "000000085956.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "coco_image_id": 172911,
+      "image": "images/001189.png",
+      "file_name": "000000172911.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 77360,
+      "image": "images/001212.png",
+      "file_name": "000000077360.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "coco_image_id": 137395,
+      "image": "images/000340.png",
+      "file_name": "000000137395.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 370793,
+      "image": "images/000511.png",
+      "file_name": "000000370793.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 169646,
+      "image": "images/001912.png",
+      "file_name": "000000169646.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 177937,
+      "image": "images/000020.png",
+      "file_name": "000000177937.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 463301,
+      "image": "images/000838.png",
+      "file_name": "000000463301.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 97428,
+      "image": "images/001867.png",
+      "file_name": "000000097428.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 425123,
+      "image": "images/000623.png",
+      "file_name": "000000425123.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 416331,
+      "image": "images/001197.png",
+      "file_name": "000000416331.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 142570,
+      "image": "images/001443.png",
+      "file_name": "000000142570.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 397675,
+      "image": "images/002679.png",
+      "file_name": "000000397675.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 540987,
+      "image": "images/000367.png",
+      "file_name": "000000540987.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 551227,
+      "image": "images/000138.png",
+      "file_name": "000000551227.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 349403,
+      "image": "images/002468.png",
+      "file_name": "000000349403.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 176728,
+      "image": "images/002540.png",
+      "file_name": "000000176728.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 337667,
+      "image": "images/000290.png",
+      "file_name": "000000337667.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 145854,
+      "image": "images/002508.png",
+      "file_name": "000000145854.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "coco_image_id": 34372,
+      "image": "images/002595.png",
+      "file_name": "000000034372.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 545944,
+      "image": "images/002061.png",
+      "file_name": "000000545944.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 502288,
+      "image": "images/002912.png",
+      "file_name": "000000502288.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 128480,
+      "image": "images/000036.png",
+      "file_name": "000000128480.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 196948,
+      "image": "images/002507.png",
+      "file_name": "000000196948.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 542792,
+      "image": "images/000813.png",
+      "file_name": "000000542792.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 572786,
+      "image": "images/000246.png",
+      "file_name": "000000572786.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 271011,
+      "image": "images/002188.png",
+      "file_name": "000000271011.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 523968,
+      "image": "images/002800.png",
+      "file_name": "000000523968.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 470458,
+      "image": "images/000770.png",
+      "file_name": "000000470458.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 419110,
+      "image": "images/002852.png",
+      "file_name": "000000419110.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 341226,
+      "image": "images/001069.png",
+      "file_name": "000000341226.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 557830,
+      "image": "images/001735.png",
+      "file_name": "000000557830.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 6811,
+      "image": "images/002849.png",
+      "file_name": "000000006811.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 466586,
+      "image": "images/001547.png",
+      "file_name": "000000466586.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 166464,
+      "image": "images/002888.png",
+      "file_name": "000000166464.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 557507,
+      "image": "images/000685.png",
+      "file_name": "000000557507.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 34975,
+      "image": "images/000105.png",
+      "file_name": "000000034975.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 434976,
+      "image": "images/001166.png",
+      "file_name": "000000434976.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 439822,
+      "image": "images/001688.png",
+      "file_name": "000000439822.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "coco_image_id": 529270,
+      "image": "images/001392.png",
+      "file_name": "000000529270.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 490182,
+      "image": "images/001244.png",
+      "file_name": "000000490182.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 264720,
+      "image": "images/000832.png",
+      "file_name": "000000264720.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 195880,
+      "image": "images/002185.png",
+      "file_name": "000000195880.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "coco_image_id": 363319,
+      "image": "images/001075.png",
+      "file_name": "000000363319.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 366326,
+      "image": "images/002077.png",
+      "file_name": "000000366326.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 120683,
+      "image": "images/000829.png",
+      "file_name": "000000120683.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 431991,
+      "image": "images/000653.png",
+      "file_name": "000000431991.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 439654,
+      "image": "images/002694.png",
+      "file_name": "000000439654.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 325586,
+      "image": "images/001232.png",
+      "file_name": "000000325586.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 197322,
+      "image": "images/001338.png",
+      "file_name": "000000197322.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 348204,
+      "image": "images/002407.png",
+      "file_name": "000000348204.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 457660,
+      "image": "images/001107.png",
+      "file_name": "000000457660.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 530248,
+      "image": "images/000848.png",
+      "file_name": "000000530248.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 249813,
+      "image": "images/001930.png",
+      "file_name": "000000249813.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 346190,
+      "image": "images/001265.png",
+      "file_name": "000000346190.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 95185,
+      "image": "images/000410.png",
+      "file_name": "000000095185.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 140073,
+      "image": "images/002348.png",
+      "file_name": "000000140073.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 332832,
+      "image": "images/000439.png",
+      "file_name": "000000332832.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 245560,
+      "image": "images/001678.png",
+      "file_name": "000000245560.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 27562,
+      "image": "images/001921.png",
+      "file_name": "000000027562.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 206800,
+      "image": "images/002881.png",
+      "file_name": "000000206800.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 527112,
+      "image": "images/000336.png",
+      "file_name": "000000527112.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 137516,
+      "image": "images/000922.png",
+      "file_name": "000000137516.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 108769,
+      "image": "images/002016.png",
+      "file_name": "000000108769.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 412631,
+      "image": "images/002169.png",
+      "file_name": "000000412631.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 450509,
+      "image": "images/001599.png",
+      "file_name": "000000450509.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "coco_image_id": 102246,
+      "image": "images/002019.png",
+      "file_name": "000000102246.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 395289,
+      "image": "images/001856.png",
+      "file_name": "000000395289.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 457726,
+      "image": "images/000120.png",
+      "file_name": "000000457726.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 549830,
+      "image": "images/000227.png",
+      "file_name": "000000549830.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 86071,
+      "image": "images/002864.png",
+      "file_name": "000000086071.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 4021,
+      "image": "images/002439.png",
+      "file_name": "000000004021.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "coco_image_id": 441462,
+      "image": "images/000747.png",
+      "file_name": "000000441462.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 455691,
+      "image": "images/002752.png",
+      "file_name": "000000455691.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 480487,
+      "image": "images/002608.png",
+      "file_name": "000000480487.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 577035,
+      "image": "images/000814.png",
+      "file_name": "000000577035.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 286081,
+      "image": "images/001929.png",
+      "file_name": "000000286081.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 567013,
+      "image": "images/000034.png",
+      "file_name": "000000567013.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 361303,
+      "image": "images/000586.png",
+      "file_name": "000000361303.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 10654,
+      "image": "images/000125.png",
+      "file_name": "000000010654.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 386043,
+      "image": "images/001819.png",
+      "file_name": "000000386043.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 489062,
+      "image": "images/000217.png",
+      "file_name": "000000489062.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 65961,
+      "image": "images/002117.png",
+      "file_name": "000000065961.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 391539,
+      "image": "images/002119.png",
+      "file_name": "000000391539.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 173482,
+      "image": "images/002539.png",
+      "file_name": "000000173482.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 53458,
+      "image": "images/001695.png",
+      "file_name": "000000053458.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 546622,
+      "image": "images/002332.png",
+      "file_name": "000000546622.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 450716,
+      "image": "images/002481.png",
+      "file_name": "000000450716.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 501013,
+      "image": "images/001358.png",
+      "file_name": "000000501013.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 328397,
+      "image": "images/000782.png",
+      "file_name": "000000328397.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 23275,
+      "image": "images/002263.png",
+      "file_name": "000000023275.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 479120,
+      "image": "images/000731.png",
+      "file_name": "000000479120.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 379318,
+      "image": "images/000275.png",
+      "file_name": "000000379318.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 3008,
+      "image": "images/000220.png",
+      "file_name": "000000003008.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 574499,
+      "image": "images/000949.png",
+      "file_name": "000000574499.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 478532,
+      "image": "images/002980.png",
+      "file_name": "000000478532.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "coco_image_id": 285037,
+      "image": "images/001347.png",
+      "file_name": "000000285037.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 325357,
+      "image": "images/000349.png",
+      "file_name": "000000325357.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 392796,
+      "image": "images/000606.png",
+      "file_name": "000000392796.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 362103,
+      "image": "images/002448.png",
+      "file_name": "000000362103.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 100098,
+      "image": "images/000065.png",
+      "file_name": "000000100098.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 75216,
+      "image": "images/002240.png",
+      "file_name": "000000075216.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 362092,
+      "image": "images/001957.png",
+      "file_name": "000000362092.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 77193,
+      "image": "images/001049.png",
+      "file_name": "000000077193.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 411775,
+      "image": "images/001087.png",
+      "file_name": "000000411775.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 305986,
+      "image": "images/002856.png",
+      "file_name": "000000305986.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "coco_image_id": 485994,
+      "image": "images/000891.png",
+      "file_name": "000000485994.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 236262,
+      "image": "images/002375.png",
+      "file_name": "000000236262.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 535211,
+      "image": "images/001064.png",
+      "file_name": "000000535211.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 409820,
+      "image": "images/000389.png",
+      "file_name": "000000409820.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 36828,
+      "image": "images/002865.png",
+      "file_name": "000000036828.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 188308,
+      "image": "images/001490.png",
+      "file_name": "000000188308.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 423481,
+      "image": "images/001331.png",
+      "file_name": "000000423481.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 519182,
+      "image": "images/002737.png",
+      "file_name": "000000519182.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 522380,
+      "image": "images/001179.png",
+      "file_name": "000000522380.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 431092,
+      "image": "images/001174.png",
+      "file_name": "000000431092.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 143533,
+      "image": "images/000069.png",
+      "file_name": "000000143533.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 43606,
+      "image": "images/000722.png",
+      "file_name": "000000043606.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 8114,
+      "image": "images/000212.png",
+      "file_name": "000000008114.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 258158,
+      "image": "images/001707.png",
+      "file_name": "000000258158.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 91079,
+      "image": "images/001810.png",
+      "file_name": "000000091079.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "coco_image_id": 120400,
+      "image": "images/002060.png",
+      "file_name": "000000120400.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 314649,
+      "image": "images/001741.png",
+      "file_name": "000000314649.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 267408,
+      "image": "images/002362.png",
+      "file_name": "000000267408.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 347253,
+      "image": "images/000551.png",
+      "file_name": "000000347253.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 530086,
+      "image": "images/000681.png",
+      "file_name": "000000530086.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 290965,
+      "image": "images/001300.png",
+      "file_name": "000000290965.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 288176,
+      "image": "images/001954.png",
+      "file_name": "000000288176.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 369309,
+      "image": "images/001671.png",
+      "file_name": "000000369309.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 229388,
+      "image": "images/001283.png",
+      "file_name": "000000229388.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 559086,
+      "image": "images/000781.png",
+      "file_name": "000000559086.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 408576,
+      "image": "images/002783.png",
+      "file_name": "000000408576.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 434923,
+      "image": "images/002478.png",
+      "file_name": "000000434923.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "coco_image_id": 91177,
+      "image": "images/002511.png",
+      "file_name": "000000091177.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 127866,
+      "image": "images/001134.png",
+      "file_name": "000000127866.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "coco_image_id": 419650,
+      "image": "images/000011.png",
+      "file_name": "000000419650.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 29116,
+      "image": "images/002580.png",
+      "file_name": "000000029116.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 108375,
+      "image": "images/000645.png",
+      "file_name": "000000108375.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 558052,
+      "image": "images/000239.png",
+      "file_name": "000000558052.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 149669,
+      "image": "images/002445.png",
+      "file_name": "000000149669.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "coco_image_id": 393950,
+      "image": "images/000797.png",
+      "file_name": "000000393950.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 93451,
+      "image": "images/001875.png",
+      "file_name": "000000093451.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 463970,
+      "image": "images/001307.png",
+      "file_name": "000000463970.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 167758,
+      "image": "images/001531.png",
+      "file_name": "000000167758.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 330387,
+      "image": "images/000555.png",
+      "file_name": "000000330387.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 226658,
+      "image": "images/002475.png",
+      "file_name": "000000226658.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 519639,
+      "image": "images/000405.png",
+      "file_name": "000000519639.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 143445,
+      "image": "images/001725.png",
+      "file_name": "000000143445.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 497312,
+      "image": "images/000404.png",
+      "file_name": "000000497312.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 36776,
+      "image": "images/001223.png",
+      "file_name": "000000036776.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 500196,
+      "image": "images/000840.png",
+      "file_name": "000000500196.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 9904,
+      "image": "images/000777.png",
+      "file_name": "000000009904.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 246909,
+      "image": "images/001719.png",
+      "file_name": "000000246909.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 190297,
+      "image": "images/002995.png",
+      "file_name": "000000190297.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 436797,
+      "image": "images/001848.png",
+      "file_name": "000000436797.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 362737,
+      "image": "images/001459.png",
+      "file_name": "000000362737.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 364205,
+      "image": "images/000229.png",
+      "file_name": "000000364205.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 399769,
+      "image": "images/001185.png",
+      "file_name": "000000399769.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 231093,
+      "image": "images/000610.png",
+      "file_name": "000000231093.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 421643,
+      "image": "images/002232.png",
+      "file_name": "000000421643.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 475535,
+      "image": "images/000987.png",
+      "file_name": "000000475535.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 487687,
+      "image": "images/000277.png",
+      "file_name": "000000487687.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 15006,
+      "image": "images/000436.png",
+      "file_name": "000000015006.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 549804,
+      "image": "images/001956.png",
+      "file_name": "000000549804.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 44220,
+      "image": "images/001416.png",
+      "file_name": "000000044220.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 297312,
+      "image": "images/001777.png",
+      "file_name": "000000297312.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 282980,
+      "image": "images/001352.png",
+      "file_name": "000000282980.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 19836,
+      "image": "images/000748.png",
+      "file_name": "000000019836.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 395974,
+      "image": "images/000712.png",
+      "file_name": "000000395974.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 336088,
+      "image": "images/002793.png",
+      "file_name": "000000336088.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 23038,
+      "image": "images/001896.png",
+      "file_name": "000000023038.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 303992,
+      "image": "images/001639.png",
+      "file_name": "000000303992.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 282694,
+      "image": "images/002921.png",
+      "file_name": "000000282694.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 348838,
+      "image": "images/000443.png",
+      "file_name": "000000348838.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 85960,
+      "image": "images/001806.png",
+      "file_name": "000000085960.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 280551,
+      "image": "images/001980.png",
+      "file_name": "000000280551.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 408331,
+      "image": "images/001663.png",
+      "file_name": "000000408331.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 264511,
+      "image": "images/001975.png",
+      "file_name": "000000264511.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 281625,
+      "image": "images/002565.png",
+      "file_name": "000000281625.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 243909,
+      "image": "images/002235.png",
+      "file_name": "000000243909.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 530558,
+      "image": "images/001724.png",
+      "file_name": "000000530558.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 428212,
+      "image": "images/001887.png",
+      "file_name": "000000428212.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 208793,
+      "image": "images/000278.png",
+      "file_name": "000000208793.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 54354,
+      "image": "images/002630.png",
+      "file_name": "000000054354.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 181098,
+      "image": "images/002140.png",
+      "file_name": "000000181098.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 461464,
+      "image": "images/002681.png",
+      "file_name": "000000461464.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 121322,
+      "image": "images/001001.png",
+      "file_name": "000000121322.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 149881,
+      "image": "images/000975.png",
+      "file_name": "000000149881.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 30160,
+      "image": "images/001948.png",
+      "file_name": "000000030160.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 481251,
+      "image": "images/002794.png",
+      "file_name": "000000481251.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 571141,
+      "image": "images/000675.png",
+      "file_name": "000000571141.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 49878,
+      "image": "images/002392.png",
+      "file_name": "000000049878.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 253834,
+      "image": "images/000950.png",
+      "file_name": "000000253834.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 392991,
+      "image": "images/001659.png",
+      "file_name": "000000392991.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 434078,
+      "image": "images/000491.png",
+      "file_name": "000000434078.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 230305,
+      "image": "images/002147.png",
+      "file_name": "000000230305.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 263973,
+      "image": "images/002527.png",
+      "file_name": "000000263973.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 96043,
+      "image": "images/000317.png",
+      "file_name": "000000096043.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 15074,
+      "image": "images/000191.png",
+      "file_name": "000000015074.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 417330,
+      "image": "images/001535.png",
+      "file_name": "000000417330.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 306169,
+      "image": "images/000927.png",
+      "file_name": "000000306169.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 193435,
+      "image": "images/002567.png",
+      "file_name": "000000193435.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 8647,
+      "image": "images/002203.png",
+      "file_name": "000000008647.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 279787,
+      "image": "images/002228.png",
+      "file_name": "000000279787.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 191122,
+      "image": "images/000399.png",
+      "file_name": "000000191122.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 399841,
+      "image": "images/002981.png",
+      "file_name": "000000399841.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 59079,
+      "image": "images/001631.png",
+      "file_name": "000000059079.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 322309,
+      "image": "images/002079.png",
+      "file_name": "000000322309.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 188372,
+      "image": "images/001839.png",
+      "file_name": "000000188372.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 321959,
+      "image": "images/002668.png",
+      "file_name": "000000321959.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 127629,
+      "image": "images/001249.png",
+      "file_name": "000000127629.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 467742,
+      "image": "images/001720.png",
+      "file_name": "000000467742.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 366240,
+      "image": "images/002053.png",
+      "file_name": "000000366240.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 126021,
+      "image": "images/001509.png",
+      "file_name": "000000126021.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 145520,
+      "image": "images/002691.png",
+      "file_name": "000000145520.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 479280,
+      "image": "images/002104.png",
+      "file_name": "000000479280.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 102662,
+      "image": "images/002616.png",
+      "file_name": "000000102662.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 257923,
+      "image": "images/001019.png",
+      "file_name": "000000257923.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 556636,
+      "image": "images/000337.png",
+      "file_name": "000000556636.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 554654,
+      "image": "images/002965.png",
+      "file_name": "000000554654.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 367553,
+      "image": "images/000535.png",
+      "file_name": "000000367553.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 96490,
+      "image": "images/001802.png",
+      "file_name": "000000096490.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 495840,
+      "image": "images/001382.png",
+      "file_name": "000000495840.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 192655,
+      "image": "images/001874.png",
+      "file_name": "000000192655.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 174276,
+      "image": "images/001317.png",
+      "file_name": "000000174276.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 155543,
+      "image": "images/002790.png",
+      "file_name": "000000155543.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 445368,
+      "image": "images/000139.png",
+      "file_name": "000000445368.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 315873,
+      "image": "images/001515.png",
+      "file_name": "000000315873.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "coco_image_id": 191919,
+      "image": "images/000231.png",
+      "file_name": "000000191919.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 69536,
+      "image": "images/001266.png",
+      "file_name": "000000069536.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 311877,
+      "image": "images/000692.png",
+      "file_name": "000000311877.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 104023,
+      "image": "images/002350.png",
+      "file_name": "000000104023.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 207234,
+      "image": "images/002796.png",
+      "file_name": "000000207234.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 481504,
+      "image": "images/000835.png",
+      "file_name": "000000481504.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 480408,
+      "image": "images/002175.png",
+      "file_name": "000000480408.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 46512,
+      "image": "images/002130.png",
+      "file_name": "000000046512.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 149053,
+      "image": "images/000071.png",
+      "file_name": "000000149053.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 70365,
+      "image": "images/001882.png",
+      "file_name": "000000070365.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 350553,
+      "image": "images/000048.png",
+      "file_name": "000000350553.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 353237,
+      "image": "images/000345.png",
+      "file_name": "000000353237.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "coco_image_id": 168016,
+      "image": "images/002756.png",
+      "file_name": "000000168016.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 557130,
+      "image": "images/002658.png",
+      "file_name": "000000557130.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 214930,
+      "image": "images/002996.png",
+      "file_name": "000000214930.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 498406,
+      "image": "images/002473.png",
+      "file_name": "000000498406.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 349390,
+      "image": "images/002071.png",
+      "file_name": "000000349390.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 101014,
+      "image": "images/000540.png",
+      "file_name": "000000101014.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 562741,
+      "image": "images/001204.png",
+      "file_name": "000000562741.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 212445,
+      "image": "images/002367.png",
+      "file_name": "000000212445.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 92212,
+      "image": "images/001920.png",
+      "file_name": "000000092212.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 143623,
+      "image": "images/001516.png",
+      "file_name": "000000143623.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 224523,
+      "image": "images/002192.png",
+      "file_name": "000000224523.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 394481,
+      "image": "images/002886.png",
+      "file_name": "000000394481.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 359270,
+      "image": "images/000392.png",
+      "file_name": "000000359270.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 390933,
+      "image": "images/001255.png",
+      "file_name": "000000390933.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 569829,
+      "image": "images/002062.png",
+      "file_name": "000000569829.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 37582,
+      "image": "images/000617.png",
+      "file_name": "000000037582.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 338168,
+      "image": "images/002230.png",
+      "file_name": "000000338168.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 68198,
+      "image": "images/000809.png",
+      "file_name": "000000068198.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 348805,
+      "image": "images/000636.png",
+      "file_name": "000000348805.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 183888,
+      "image": "images/000007.png",
+      "file_name": "000000183888.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 109888,
+      "image": "images/000515.png",
+      "file_name": "000000109888.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 371406,
+      "image": "images/000371.png",
+      "file_name": "000000371406.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 124914,
+      "image": "images/002310.png",
+      "file_name": "000000124914.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 80091,
+      "image": "images/001170.png",
+      "file_name": "000000080091.jpg",
+      "license": "No known copyright restrictions"
+    },
+    {
+      "coco_image_id": 253686,
+      "image": "images/001805.png",
+      "file_name": "000000253686.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 267998,
+      "image": "images/001432.png",
+      "file_name": "000000267998.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 410779,
+      "image": "images/002503.png",
+      "file_name": "000000410779.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 212199,
+      "image": "images/000172.png",
+      "file_name": "000000212199.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 572801,
+      "image": "images/001551.png",
+      "file_name": "000000572801.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 513111,
+      "image": "images/000420.png",
+      "file_name": "000000513111.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 215881,
+      "image": "images/000098.png",
+      "file_name": "000000215881.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 481532,
+      "image": "images/001302.png",
+      "file_name": "000000481532.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 45554,
+      "image": "images/002688.png",
+      "file_name": "000000045554.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 558871,
+      "image": "images/001556.png",
+      "file_name": "000000558871.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 39000,
+      "image": "images/001911.png",
+      "file_name": "000000039000.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 116834,
+      "image": "images/000968.png",
+      "file_name": "000000116834.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 289523,
+      "image": "images/001684.png",
+      "file_name": "000000289523.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 388466,
+      "image": "images/002369.png",
+      "file_name": "000000388466.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 495134,
+      "image": "images/002205.png",
+      "file_name": "000000495134.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 33123,
+      "image": "images/002573.png",
+      "file_name": "000000033123.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 8025,
+      "image": "images/001619.png",
+      "file_name": "000000008025.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 348116,
+      "image": "images/002032.png",
+      "file_name": "000000348116.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 195368,
+      "image": "images/001592.png",
+      "file_name": "000000195368.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 442685,
+      "image": "images/000148.png",
+      "file_name": "000000442685.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 219355,
+      "image": "images/002254.png",
+      "file_name": "000000219355.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 237511,
+      "image": "images/002646.png",
+      "file_name": "000000237511.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 327168,
+      "image": "images/001147.png",
+      "file_name": "000000327168.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "coco_image_id": 446694,
+      "image": "images/002657.png",
+      "file_name": "000000446694.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 265990,
+      "image": "images/001383.png",
+      "file_name": "000000265990.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 117935,
+      "image": "images/000657.png",
+      "file_name": "000000117935.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 590,
+      "image": "images/002078.png",
+      "file_name": "000000000590.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 215231,
+      "image": "images/001545.png",
+      "file_name": "000000215231.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 415594,
+      "image": "images/001125.png",
+      "file_name": "000000415594.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 267978,
+      "image": "images/000151.png",
+      "file_name": "000000267978.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 91279,
+      "image": "images/002080.png",
+      "file_name": "000000091279.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 159444,
+      "image": "images/000452.png",
+      "file_name": "000000159444.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 416766,
+      "image": "images/002139.png",
+      "file_name": "000000416766.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 501420,
+      "image": "images/002604.png",
+      "file_name": "000000501420.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 503687,
+      "image": "images/001821.png",
+      "file_name": "000000503687.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 291285,
+      "image": "images/000812.png",
+      "file_name": "000000291285.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 64341,
+      "image": "images/000864.png",
+      "file_name": "000000064341.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 400642,
+      "image": "images/000676.png",
+      "file_name": "000000400642.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 79901,
+      "image": "images/002161.png",
+      "file_name": "000000079901.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 285160,
+      "image": "images/001217.png",
+      "file_name": "000000285160.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 571920,
+      "image": "images/001350.png",
+      "file_name": "000000571920.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 320131,
+      "image": "images/000433.png",
+      "file_name": "000000320131.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 90679,
+      "image": "images/000182.png",
+      "file_name": "000000090679.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 244096,
+      "image": "images/002225.png",
+      "file_name": "000000244096.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 462132,
+      "image": "images/002875.png",
+      "file_name": "000000462132.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 286100,
+      "image": "images/000091.png",
+      "file_name": "000000286100.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 9843,
+      "image": "images/002712.png",
+      "file_name": "000000009843.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 30307,
+      "image": "images/001754.png",
+      "file_name": "000000030307.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 452011,
+      "image": "images/002265.png",
+      "file_name": "000000452011.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "coco_image_id": 175430,
+      "image": "images/000559.png",
+      "file_name": "000000175430.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "coco_image_id": 373866,
+      "image": "images/002546.png",
+      "file_name": "000000373866.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 177818,
+      "image": "images/001109.png",
+      "file_name": "000000177818.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 530408,
+      "image": "images/001603.png",
+      "file_name": "000000530408.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 332113,
+      "image": "images/000422.png",
+      "file_name": "000000332113.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 514860,
+      "image": "images/002915.png",
+      "file_name": "000000514860.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 138007,
+      "image": "images/001616.png",
+      "file_name": "000000138007.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 407711,
+      "image": "images/001062.png",
+      "file_name": "000000407711.jpg",
+      "license": "Attribution-NoDerivs License"
+    },
+    {
+      "coco_image_id": 259112,
+      "image": "images/000541.png",
+      "file_name": "000000259112.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 60988,
+      "image": "images/001325.png",
+      "file_name": "000000060988.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 11877,
+      "image": "images/000341.png",
+      "file_name": "000000011877.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 106786,
+      "image": "images/000429.png",
+      "file_name": "000000106786.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 20906,
+      "image": "images/002997.png",
+      "file_name": "000000020906.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 281853,
+      "image": "images/002742.png",
+      "file_name": "000000281853.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 143224,
+      "image": "images/001692.png",
+      "file_name": "000000143224.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 226256,
+      "image": "images/000234.png",
+      "file_name": "000000226256.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 175111,
+      "image": "images/001271.png",
+      "file_name": "000000175111.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 522430,
+      "image": "images/000616.png",
+      "file_name": "000000522430.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 215346,
+      "image": "images/002213.png",
+      "file_name": "000000215346.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 67974,
+      "image": "images/002352.png",
+      "file_name": "000000067974.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 116819,
+      "image": "images/001843.png",
+      "file_name": "000000116819.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 53539,
+      "image": "images/002670.png",
+      "file_name": "000000053539.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 263866,
+      "image": "images/002389.png",
+      "file_name": "000000263866.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 458738,
+      "image": "images/000209.png",
+      "file_name": "000000458738.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 465566,
+      "image": "images/000926.png",
+      "file_name": "000000465566.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 135267,
+      "image": "images/001462.png",
+      "file_name": "000000135267.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 49662,
+      "image": "images/002778.png",
+      "file_name": "000000049662.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 337502,
+      "image": "images/000459.png",
+      "file_name": "000000337502.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 173897,
+      "image": "images/000826.png",
+      "file_name": "000000173897.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 126994,
+      "image": "images/001345.png",
+      "file_name": "000000126994.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 287882,
+      "image": "images/000568.png",
+      "file_name": "000000287882.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 306989,
+      "image": "images/002027.png",
+      "file_name": "000000306989.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 497375,
+      "image": "images/000740.png",
+      "file_name": "000000497375.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 564185,
+      "image": "images/000152.png",
+      "file_name": "000000564185.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 50988,
+      "image": "images/001781.png",
+      "file_name": "000000050988.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 543860,
+      "image": "images/001835.png",
+      "file_name": "000000543860.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 148329,
+      "image": "images/002537.png",
+      "file_name": "000000148329.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 157192,
+      "image": "images/000563.png",
+      "file_name": "000000157192.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 441891,
+      "image": "images/002424.png",
+      "file_name": "000000441891.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 208029,
+      "image": "images/002133.png",
+      "file_name": "000000208029.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 289677,
+      "image": "images/002500.png",
+      "file_name": "000000289677.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 454892,
+      "image": "images/002446.png",
+      "file_name": "000000454892.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 315813,
+      "image": "images/001885.png",
+      "file_name": "000000315813.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 149961,
+      "image": "images/000854.png",
+      "file_name": "000000149961.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 361055,
+      "image": "images/002142.png",
+      "file_name": "000000361055.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 196085,
+      "image": "images/002020.png",
+      "file_name": "000000196085.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 191879,
+      "image": "images/002413.png",
+      "file_name": "000000191879.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 508969,
+      "image": "images/001517.png",
+      "file_name": "000000508969.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 466196,
+      "image": "images/001983.png",
+      "file_name": "000000466196.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    },
+    {
+      "coco_image_id": 232762,
+      "image": "images/000308.png",
+      "file_name": "000000232762.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 446372,
+      "image": "images/000996.png",
+      "file_name": "000000446372.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 362618,
+      "image": "images/001979.png",
+      "file_name": "000000362618.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 393140,
+      "image": "images/000255.png",
+      "file_name": "000000393140.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 311922,
+      "image": "images/000199.png",
+      "file_name": "000000311922.jpg",
+      "license": "Attribution-ShareAlike License"
+    },
+    {
+      "coco_image_id": 334185,
+      "image": "images/002972.png",
+      "file_name": "000000334185.jpg",
+      "license": "Attribution License"
+    },
+    {
+      "coco_image_id": 440314,
+      "image": "images/002431.png",
+      "file_name": "000000440314.jpg",
+      "license": "Attribution-NonCommercial-NoDerivs License"
+    },
+    {
+      "coco_image_id": 483389,
+      "image": "images/001791.png",
+      "file_name": "000000483389.jpg",
+      "license": "Attribution-NonCommercial License"
+    },
+    {
+      "coco_image_id": 443278,
+      "image": "images/001044.png",
+      "file_name": "000000443278.jpg",
+      "license": "Attribution-NonCommercial-ShareAlike License"
+    }
+  ],
+  "fine_tune_pool_size": 2400,
+  "extra_seed_offsets_for_baseline_prompts": [
+    100,
+    200
+  ],
+  "variants": {
+    "base": {
+      "weights": "pretrained",
+      "sampler": "ddim",
+      "steps": 50,
+      "guidance_scale": 7.5,
+      "label": "base: pretrained, DDIM 50"
+    },
+    "fast": {
+      "weights": "pretrained",
+      "sampler": "dpmpp_2m_karras",
+      "steps": 20,
+      "guidance_scale": 7.5,
+      "label": "fast: pretrained, DPM++ 2M Karras 20"
+    },
+    "lora": {
+      "weights": "lora",
+      "sampler": "ddim",
+      "steps": 50,
+      "guidance_scale": 7.5,
+      "label": "lora: cross-attention LoRA, DDIM 50"
+    }
+  }
+}

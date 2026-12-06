@@ -1,0 +1,75 @@
+{
+  "config": {
+    "max_steps": 1500,
+    "batch_size": 4,
+    "grad_accum": 1,
+    "lr": 0.0001,
+    "warmup_steps": 100,
+    "min_lr_ratio": 0.1,
+    "weight_decay": 0.01,
+    "max_grad_norm": 1.0,
+    "rank": 8,
+    "alpha": 8,
+    "target_modules": [
+      "attn2.to_q",
+      "attn2.to_k",
+      "attn2.to_v",
+      "attn2.to_out.0"
+    ],
+    "caption_dropout": 0.1,
+    "resolution": 512,
+    "seed": 42,
+    "gradient_checkpointing": true,
+    "num_workers": 2,
+    "log_every": 10,
+    "val_every": 100,
+    "sample_every": 500,
+    "sample_steps": 30,
+    "val_timesteps": [
+      100,
+      300,
+      500,
+      700,
+      900
+    ]
+  },
+  "lora": {
+    "rank": 8,
+    "alpha": 8,
+    "target_modules": [
+      "attn2.to_q",
+      "attn2.to_k",
+      "attn2.to_v",
+      "attn2.to_out.0"
+    ],
+    "base_model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "steps": 1500,
+    "trainable_params": 795648,
+    "peft_config": {
+      "r": 8,
+      "lora_alpha": 8
+    }
+  },
+  "train_images": 2400,
+  "val_images": 20,
+  "epochs": 2.5,
+  "train_minutes": 38.07,
+  "sec_per_step": 1.523,
+  "peak_memory_mb": 4526.1,
+  "val_loss_start": 0.149215966463089,
+  "val_loss_end": 0.14904506504535675,
+  "instability_events": [],
+  "environment": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch": "2.8.0",
+    "diffusers": "0.36.0",
+    "transformers": "4.57.6",
+    "peft": "0.17.1",
+    "accelerate": "1.10.1",
+    "safetensors": "0.7.0",
+    "gpu": "Tesla T4",
+    "gpu_memory_gb": 14.6,
+    "cuda": "12.8"
+  }
+}
