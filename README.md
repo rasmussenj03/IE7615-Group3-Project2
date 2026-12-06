@@ -2,7 +2,7 @@
 
 A text-to-image pipeline built on a Transformer text encoder and a diffusion-based image generator, using a curated subset of COCO Captions.
 
-## Milestone 1 Summary
+# Milestone 1 Summary
 
 | Notebook | What it does | Result |
 |---|---|---|
@@ -93,3 +93,17 @@ Notebook 2 resumes: an image with an existing JSON file is not regenerated. The 
 - Seeds are the Milestone 1 `generation_seed` values (1001 to 1020) plus fixed offsets (0, 100, 200). Each image gets its own CPU generator, so results do not depend on batch size or GPU.
 - The hand-written loop reproduces `StableDiffusionPipeline` exactly with the same components and seeds (notebook 1, Section 4).
 
+# Milestone 3 Summary
+
+Analysis of the prior models was performed. Please see each of the following notebooks for specfic figures and tables for each of the analyses.
+
+| Path | Description |
+|---|---|
+| `Group3_Project2_Milestone3_Task1.ipynb` | Task 1 - computing quantitative metrics, such as FID, and IS. |
+| `Group3_Project2_Milestone3_Task2.ipynb` | Task 2 - prompt to image alignment. Quantative analysis of how similar the resulting image is to the caption. |
+| `Group3_Project2_Milestone3_Task3.ipynb` | Task 3 - chekcing for parameter sensitivity in Stable Diffusion. Reanalyzed the Milestone 2 sweeps across four inference settings, using the same six captions.|
+| `Group3_Project2_Milestone3_Task4.ipynb` | Task 4 - a comparative evaluation of the model variants. All variants use the same held-out captions and seeds, and each variant changes one thing relative to the baseline. |
+
+## Running Milestone 3
+
+All notebooks can be run independently of each other. Each highlights a different analysis of the model.
