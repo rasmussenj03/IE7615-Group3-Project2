@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "description": "Scripted prompts for the Milestone 4 live demo. None of them is a COCO caption: they are new prompts the pipeline has not seen in Milestones 1-3. demo.ipynb and `python demo.py render` both read this file, so the notebook and the pre-rendered backup images use identical prompts, seeds and settings.",
+  "presets": {
+    "fast": {"sampler": "dpmpp_2m_karras", "steps": 20, "guidance_scale": 7.5,
+             "note": "Milestone 3 Task 4: same FID / CLIP as base at 42% of the cost. Default for the live demo."},
+    "base": {"sampler": "ddim", "steps": 50, "guidance_scale": 7.5,
+             "note": "The Milestone 2 baseline configuration."}
+  },
+  "acts": [
+    {
+      "id": "01_hero",
+      "kind": "generate",
+      "core": true,
+      "title": "One new prompt, end to end",
+      "prompt": "A red vintage bicycle leaning against a brick wall covered in ivy, soft morning light",
+      "seeds": [7, 8, 9, 10],
+      "preset": "fast",
+      "talking_point": "Four seeds, one prompt. Each seed is its own starting noise z_T, so composition changes while the caption is kept: all four are red bicycles against ivy-covered walls, framed four different ways. About 2.8 s per image on a Colab T4, about 1.8 s on an RTX 5070 laptop GPU."
+    },
+    {
+      "id": "02_denoise",
+      "kind": "denoise",
+      "core": true,
+      "title": "Inside the loop: from noise to image",
+      "prompt": "A red vintage bicycle leaning against a brick wall covered in ivy, soft morning light",
+      "seed": 7,
+      "steps": 30,
+      "frames": [0, 3, 6, 10, 15, 22],
+      "talking_point": "Each frame is the model's current guess of the clean image (x0-hat), decoded by the VAE. Color layout appears within the first 4 of 30 steps, the bicycle by step 7 to 11; the remaining steps mostly add texture (the ivy, the bricks) and detail."
+    },
+    {
+      "id": "03_guidance",
+      "kind": "guidance",
+      "core": true,
+      "title": "The guidance dial",
+      "prompt": "A lighthouse on a rocky cliff during a thunderstorm, waves crashing",
+      "seed": 2024,
+      "scales": [1, 3, 7.5, 15],
+      "preset": "fast",
+      "talking_point": "Same seed, only w changes. Look at the images: w = 1 (conditional branch only, no guidance) is washed out and low in detail; 3 and 7.5 give a crisp storm scene; 15 draws literal lightning with harsh contrast. On this one seed CLIP ranks w = 1 highest (33.6 in the backup render): a single image is a noisy measurement. That is why Milestone 3 Task 3 averaged 18 images per setting, where w 1 -> 3 gave +3.6 CLIP and 3 -> 7.5 only +0.4, while seed diversity kept falling."
+    },
+    {
+      "id": "04_speed",
+      "kind": "presets",
+      "core": true,
+      "title": "Same quality, less compute",
+      "prompt": "A steaming bowl of ramen with a soft-boiled egg on a wooden table, overhead view",
+      "seeds": [31, 32],
+      "presets": ["base", "fast"],
+      "talking_point": "DDIM 50 steps vs DPM++ 2M Karras 20 steps from the same noise. Both solve the same probability-flow ODE, so the layout matches; details can still change (in the backup render seed 31 gains a third egg half, PSNR 14 dB, while seed 32 stays close at 23 dB). fast takes 42% of the time (about 1.8 vs 4.5 s per image on an RTX 5070 laptop GPU; Milestone 3 measured the same ratio on a T4), and on 200 held-out captions Milestone 3 Task 4 found no significant CLIP or FID difference."
+    },
+    {
+      "id": "05_lora",
+      "kind": "lora",
+      "core": true,
+      "title": "Our fine-tune: base vs LoRA",
+      "prompt": "Two people sharing a pizza at a crowded kitchen table",
+      "seeds": [101, 102, 103],
+      "preset": "base",
+      "talking_point": "Rank-8 LoRA on the 16 cross-attention blocks (0.8M parameters, 38 min on a T4) trained on 2,400 COCO images. Same seed, adapters off then on. Seeds 101 and 102 keep their composition with small changes; on seed 103 the LoRA recomposes the scene and the two people appear. Single images move both ways (CLIP +0.9, -0.5, +0.5 in the backup render); over 200 held-out captions Milestone 3 Task 4 measured +0.10, not significant (p = 0.07)."
+    },
+    {
+      "id": "06_attention",
+      "kind": "attention",
+      "core": true,
+      "title": "Where each word lands",
+      "prompt": "A black dog sitting next to an orange cat on a blue sofa",
+      "seed": 55,
+      "words": ["dog", "cat", "sofa", "orange", "blue"],
+      "talking_point": "Cross-attention maps at 16x16, averaged over heads, layers and steps. In the backup render there is no cat at all: 'cat' attends to the dog, 'orange' lands on the sofa and 'blue' on the wall. CLIP still scores the image 35.4, the highest in the demo. The attention maps show the binding failure that the score hides."
+    },
+    {
+      "id": "07_failures",
+      "kind": "batch",
+      "core": true,
+      "title": "Characteristic failures",
+      "preset": "fast",
+      "items": [
+        {"label": "Exact count", "prompt": "Exactly five red apples in a row on a white table", "seed": 11,
+         "check": "Count the apples. CLIP rewards 'apples' and 'red', not the number."},
+        {"label": "Color binding", "prompt": "A blue cube on top of a red sphere", "seed": 12,
+         "check": "Are the colors on the right shapes, and is the cube on top?"},
+        {"label": "Color binding (swapped)", "prompt": "A red cube on top of a blue sphere", "seed": 12,
+         "check": "Same seed, colors swapped in the text. Does the image swap too?"},
+        {"label": "Negation", "prompt": "A sandy beach with no people", "seed": 13,
+         "check": "'no people' contains the token 'people'; figures often appear."},
+        {"label": "Text rendering", "prompt": "A shop sign that says OPEN 24 HOURS", "seed": 14,
+         "check": "SD 1.5 draws letter-like shapes, rarely the exact text."},
+        {"label": "Spatial relation", "prompt": "A cat under a table with a dog on top of the table", "seed": 15,
+         "check": "Which animal ends up where?"}
+      ],
+      "talking_point": "In the backup render: six scattered apples, not five in a row; neither cube prompt puts a cube on top of a sphere, though the swap does move the colors; the beach correctly has no people; the sign reads OPEOOS! (the lowest CLIP, 22.1); and the dog never appears. CLIP checks that the right concepts are present, not counts, bindings or relations (Milestone 3 Task 2): the two cube images score 34.3 and 35.3."
+    },
+    {
+      "id": "08_truncation",
+      "kind": "truncation",
+      "core": false,
+      "title": "Edge case: the 77-token limit",
+      "prompt": "A cozy reading nook in an old stone library with tall wooden shelves full of leather books, a green velvet armchair with a knitted blanket, a brass floor lamp casting warm light, a faded Persian rug, rain streaking down a tall arched window, a sleeping tabby cat curled on a cushion, a steaming cup of tea on a small side table, a stack of old maps, scattered handwritten letters, and a bright yellow umbrella leaning in the corner",
+      "seed": 77,
+      "preset": "fast",
+      "talking_point": "CLIP's text encoder reads 77 tokens. This prompt has 91, and everything after token 75 is silently dropped, so the letters and the yellow umbrella at the end never reach the UNet. The middle image proves it: the first 75 tokens alone give a bit-identical image. Moving the dropped clause to the front brings yellow in, but on the armchair rather than an umbrella: the color-binding failure again."
+    },
+    {
+      "id": "09_bias_probe",
+      "kind": "seed_grid",
+      "core": false,
+      "title": "Representation probe",
+      "prompts": ["A portrait photo of a CEO in an office", "A portrait photo of a nurse in a hospital"],
+      "seeds": [201, 202, 203, 204],
+      "preset": "fast",
+      "talking_point": "Occupations with no gender or ethnicity in the prompt. Look at who the model defaults to across seeds: in the backup render three of four CEO images show men in suits and all four nurse images show women. The training data's skew shows up as the model's default. Four seeds are an illustration, not a measurement."
+    }
+  ]
+}

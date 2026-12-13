@@ -19,6 +19,10 @@ accelerate==1.10.1
 safetensors==0.7.0
 peft==0.17.1  # LoRA adapters for the Milestone 2 cross-attention fine-tune
 
+# Milestone 4 browser demo (app.py)
+gradio==6.15.1  # newest release compatible with FiftyOne 1.16 (both need starlette; 6.16+ needs >=1.0)
+huggingface-hub==0.36.2  # transformers 4.57 needs <1.0; newer gradio releases pull in 2.x
+
 # Notebook environment and utilities
 jupyter==1.1.1
 ipykernel==6.31.0
