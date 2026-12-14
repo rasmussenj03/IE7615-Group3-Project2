@@ -6,6 +6,8 @@ The demo runs our own pipeline on new prompts: the hand-wired Stable Diffusion 1
 |---|---|
 | `demo.ipynb` | The notebook that drives the live Module 14 demo: nine short acts plus an interactive prompt panel for audience prompts |
 | `app.py` | Browser demo (Gradio): choose the model and type a prompt in a web page |
+| `gallery/` | **Results gallery deliverable:** 25 labeled, captioned prompt → image examples in four sections (successes, partial successes, failures, edge cases), as [a Markdown page](gallery/README.md) and [a PDF](gallery/gallery.pdf) |
+| `gallery.json`, `gallery.py` | The gallery's selection and captions, and the script that builds `gallery/` from them |
 | `demo.py` | The demo module (`Demo` class) and a command-line renderer. The notebook, the browser app and the CLI all use it |
 | `demo_prompts.json` | Every scripted prompt, seed and setting, with the talking point for each act. None of the prompts is a COCO caption |
 | `outputs/demo/` | Pre-rendered backup figures and images from `python demo.py render` (`index.md` lists every image with its settings) |
@@ -49,6 +51,19 @@ uv pip install --python "$HOME\venvs\ie7615\Scripts\python.exe" -r requirements.
 To activate the environment instead, first allow scripts for the current window only: `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass`. (With plain pip: `python -m venv ...`, then `pip install` with the same arguments.) The demo was tested end to end with exactly these versions, installed from `requirements.txt` into a fresh environment. The browser app's code path (generation, LoRA, safety checker, CLIP scoring, the Gradio page) was also checked with newer releases (transformers 5.27, diffusers 0.43, peft 0.22, gradio 6.33) on small test models, but only the pinned set has been run with the full SD 1.5 weights and reproduces the committed images.
 
 The first run downloads SD 1.5 (about 4 GB), the SD safety checker (about 1.2 GB) and CLIP ViT-B/32 (about 600 MB) into the Hugging Face cache. The LoRA weights are already in the repository.
+
+## Results gallery
+
+`gallery/` holds the curated gallery: 25 prompt → image examples (51 images) chosen from the Milestone 2 sweeps, the Milestone 3 evaluation set and the demo renders, in four sections: strong successes, partial successes, characteristic failures and edge cases. Each example shows the prompt, the model, sampler, steps, guidance scale and seed, the CLIP ViT-B/32 score of every image, a caption, and the path of the original image. It comes in two forms built from the same source: [gallery/README.md](gallery/README.md), which renders on GitHub, and [gallery/gallery.pdf](gallery/gallery.pdf).
+
+To change the gallery, edit `gallery.json`: each example lists its section, title, caption and image paths, with an optional label for each image. Then rebuild:
+
+```bash
+python "Milestone 4/gallery.py"              # about 20 s; computes CLIP for images that do not store a score
+python "Milestone 4/gallery.py" --no-score   # skip scoring (no torch or model download needed)
+```
+
+The prompt and settings come from the JSON record next to each image, so the labels cannot drift from what was generated. `gallery/images/` holds JPEG copies of the selected images; the lossless originals stay in their milestone folders. `gallery/entries.jsonl` lists every example with its resolved settings and scores, for use in the report.
 
 ## Browser demo
 
