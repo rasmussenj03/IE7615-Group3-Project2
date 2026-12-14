@@ -107,3 +107,15 @@ Analysis of the prior models was performed. Please see each of the following not
 ## Running Milestone 3
 
 All notebooks can be run independently of each other. Each highlights a different analysis of the model.
+
+# Milestone 4: Live demo
+
+`Milestone 4/demo.ipynb` drives the Module 14 live demonstration with the Milestone 2 pipeline (`t2i.py`), the Milestone 3 LoRA adapter and CLIP ViT-B/32 scoring, on new prompts. It covers the denoising loop, guidance, sampler cost, base vs LoRA, cross-attention maps, failure modes, the 77-token limit and a representation probe, and ends with an interactive panel for audience prompts. A safety checker filters every image. See `Milestone 4/README.md`.
+
+| Path | Description |
+|---|---|
+| `Milestone 4/demo.ipynb` | The live demo notebook (Colab or local, CUDA GPU) |
+| `Milestone 4/gallery/` | Results gallery: 25 labeled and captioned prompt → image examples (successes, partial successes, failures, edge cases) as a [Markdown page](Milestone%204/gallery/README.md) and a [PDF](Milestone%204/gallery/gallery.pdf). Built from `Milestone 4/gallery.json` by `Milestone 4/gallery.py` |
+| `Milestone 4/app.py` | Browser demo: choose the model (pretrained SD 1.5, our COCO LoRA, or both side by side) and the prompt in a web page. `python app.py`, then open http://127.0.0.1:7860 |
+| `Milestone 4/demo.py` | Demo module and CLI: `python demo.py render` pre-renders every act to `outputs/demo/` |
+| `Milestone 4/demo_prompts.json` | Prompts, seeds, settings and talking points for every act |

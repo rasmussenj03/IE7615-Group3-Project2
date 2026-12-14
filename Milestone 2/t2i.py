@@ -562,12 +562,19 @@ class ClipScorer:
         self.model = CLIPModel.from_pretrained(model_id).to(self.device).eval()
         self.processor = CLIPProcessor.from_pretrained(model_id)
 
+    @staticmethod
+    def _projected(out) -> torch.Tensor:
+        """transformers 4.x returns the projected embedding as a tensor; 5.x returns an output
+        object that holds it in pooler_output."""
+        return out if isinstance(out, torch.Tensor) else out.pooler_output
+
     @torch.no_grad()
     def image_embeds(self, images: Sequence[Image.Image], batch_size: int = 32) -> torch.Tensor:
         chunks = []
         for i in range(0, len(images), batch_size):
             inputs = self.processor(images=list(images[i:i + batch_size]), return_tensors="pt").to(self.device)
-            chunks.append(torch.nn.functional.normalize(self.model.get_image_features(**inputs), dim=-1).cpu())
+            feats = self._projected(self.model.get_image_features(**inputs))
+            chunks.append(torch.nn.functional.normalize(feats, dim=-1).cpu())
         return torch.cat(chunks)
 
     @torch.no_grad()
@@ -576,7 +583,8 @@ class ClipScorer:
         for i in range(0, len(texts), batch_size):
             inputs = self.processor.tokenizer(list(texts[i:i + batch_size]), padding=True, truncation=True,
                                               return_tensors="pt").to(self.device)
-            chunks.append(torch.nn.functional.normalize(self.model.get_text_features(**inputs), dim=-1).cpu())
+            feats = self._projected(self.model.get_text_features(**inputs))
+            chunks.append(torch.nn.functional.normalize(feats, dim=-1).cpu())
         return torch.cat(chunks)
 
     def clip_score(self, images: Sequence[Image.Image], texts: Sequence[str]) -> np.ndarray:
